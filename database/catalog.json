@@ -6,7 +6,7 @@
     "code": "016",
     "name": "Galinha caipira ao molho",
     "description": "",
-    "price": 5700,
+    "price": 5990,
     "unit": "700g",
     "image": null,
     "active": true,
@@ -40,7 +40,7 @@
     "code": "013",
     "name": "Bife ao molho",
     "description": "Os bifes não incluem acompanhamento.",
-    "price": 5290,
+    "price": 5690,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -55,7 +55,7 @@
     "code": "015",
     "name": "Carne de sol na manteiga da terra",
     "description": "",
-    "price": 8050,
+    "price": 8690,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -89,7 +89,7 @@
     "code": "011",
     "name": "Bife à cavalo ao molho",
     "description": "Os bifes não incluem acompanhamento.",
-    "price": 5990,
+    "price": 6290,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -104,7 +104,7 @@
     "code": "301",
     "name": "Buchada de carneiro",
     "description": "",
-    "price": 8650,
+    "price": 9500,
     "unit": "500g",
     "image": null,
     "active": true,
@@ -138,7 +138,7 @@
     "code": "014",
     "name": "Bife grelhado",
     "description": "Os bifes não incluem acompanhamento.",
-    "price": 5290,
+    "price": 5490,
     "unit": "250g",
     "image": null,
     "active": true,
@@ -153,7 +153,7 @@
     "code": "305",
     "name": "Guisado de carneiro",
     "description": "",
-    "price": 8250,
+    "price": 9050,
     "unit": "700g",
     "image": null,
     "active": true,
@@ -187,7 +187,7 @@
     "code": "012",
     "name": "Bife acebolado ao molho",
     "description": "Os bifes não incluem acompanhamento.",
-    "price": 5450,
+    "price": 5690,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -202,7 +202,7 @@
     "code": "009",
     "name": "Panelada de carne bovina",
     "description": "",
-    "price": 6250,
+    "price": 6850,
     "unit": "500g",
     "image": null,
     "active": true,
@@ -236,7 +236,7 @@
     "code": "626",
     "name": "Gostosinho cacique",
     "description": "(Cuscuz, carne moida ao molho e queijo coalho ralado)",
-    "price": 1590,
+    "price": 1750,
     "unit": "",
     "image": null,
     "active": true,
@@ -251,7 +251,7 @@
     "code": "920",
     "name": "Ovo caipira cozido",
     "description": "",
-    "price": 680,
+    "price": 730,
     "unit": "(01 und)",
     "image": null,
     "active": true,
@@ -266,7 +266,7 @@
     "code": "911",
     "name": "Cuscuz",
     "description": "",
-    "price": 650,
+    "price": 700,
     "unit": "180g",
     "image": null,
     "active": true,
@@ -296,7 +296,7 @@
     "code": "900",
     "name": "Cuscuz com leite e creme nata",
     "description": "",
-    "price": 1050,
+    "price": 1190,
     "unit": "",
     "image": null,
     "active": true,
@@ -311,7 +311,7 @@
     "code": "922",
     "name": "Ovo caipira frito",
     "description": "",
-    "price": 650,
+    "price": 700,
     "unit": "(01 und)",
     "image": null,
     "active": true,
@@ -326,7 +326,7 @@
     "code": "899",
     "name": "Cuscuz ao leite e queijo ralado",
     "description": "",
-    "price": 1050,
+    "price": 1150,
     "unit": "",
     "image": null,
     "active": true,
@@ -341,7 +341,7 @@
     "code": "901",
     "name": "Bacon frito",
     "description": "",
-    "price": 980,
+    "price": 1100,
     "unit": "120g",
     "image": null,
     "active": true,
@@ -356,7 +356,7 @@
     "code": "897",
     "name": "Farofa de cuscuz com bacon e ovo",
     "description": "",
-    "price": 1950,
+    "price": 2150,
     "unit": "",
     "image": null,
     "active": true,
@@ -371,7 +371,7 @@
     "code": "913",
     "name": "Caldo de carne bovina",
     "description": "",
-    "price": 980,
+    "price": 1090,
     "unit": "250ml",
     "image": null,
     "active": true,
@@ -386,7 +386,7 @@
     "code": "923",
     "name": "Pamonha",
     "description": "",
-    "price": 850,
+    "price": 1000,
     "unit": "",
     "image": null,
     "active": true,
@@ -401,7 +401,7 @@
     "code": "909",
     "name": "Caldo de carne bovina",
     "description": "",
-    "price": 1350,
+    "price": 1490,
     "unit": "350ml",
     "image": null,
     "active": true,
@@ -416,7 +416,7 @@
     "code": "907",
     "name": "Canjica",
     "description": "",
-    "price": 890,
+    "price": 950,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -431,7 +431,7 @@
     "code": "914",
     "name": "Canja",
     "description": "",
-    "price": 980,
+    "price": 990,
     "unit": "250ml",
     "image": null,
     "active": true,
@@ -446,7 +446,7 @@
     "code": "924",
     "name": "Presunto",
     "description": "",
-    "price": 820,
+    "price": 900,
     "unit": "100g",
     "image": null,
     "active": true,
@@ -461,7 +461,7 @@
     "code": "910",
     "name": "Canja",
     "description": "",
-    "price": 1350,
+    "price": 1390,
     "unit": "350ml",
     "image": null,
     "active": true,
@@ -476,7 +476,7 @@
     "code": "929",
     "name": "Queijo coalho in natura",
     "description": "",
-    "price": 980,
+    "price": 1090,
     "unit": "100g",
     "image": null,
     "active": true,
@@ -491,7 +491,7 @@
     "code": "557",
     "name": "Batata frita",
     "description": "",
-    "price": 2450,
+    "price": 2750,
     "unit": "450g",
     "image": null,
     "active": true,
@@ -506,7 +506,7 @@
     "code": "928",
     "name": "Queijo coalho na chapa",
     "description": "",
-    "price": 1100,
+    "price": 1190,
     "unit": "100g",
     "image": null,
     "active": true,
@@ -536,7 +536,7 @@
     "code": "908",
     "name": "Coalhada caseira",
     "description": "",
-    "price": 890,
+    "price": 950,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -551,7 +551,7 @@
     "code": "569",
     "name": "Manteiga da terra",
     "description": "",
-    "price": 450,
+    "price": 500,
     "unit": "35g",
     "image": null,
     "active": true,
@@ -566,7 +566,7 @@
     "code": "607",
     "name": "Manteiga",
     "description": "",
-    "price": 540,
+    "price": 600,
     "unit": "35g",
     "image": null,
     "active": true,
@@ -581,7 +581,7 @@
     "code": "898",
     "name": "Creme de nata",
     "description": "",
-    "price": 550,
+    "price": 600,
     "unit": "50g",
     "image": null,
     "active": true,
@@ -611,7 +611,7 @@
     "code": "570",
     "name": "Macaxeira frita",
     "description": "",
-    "price": 2450,
+    "price": 2700,
     "unit": "500g",
     "image": null,
     "active": true,
@@ -641,7 +641,7 @@
     "code": "936",
     "name": "Leite com café (p/ viagem)",
     "description": "",
-    "price": 850,
+    "price": 890,
     "unit": "290ml",
     "image": null,
     "active": true,
@@ -671,7 +671,7 @@
     "code": "912",
     "name": "Leite (gelado/quente)",
     "description": "",
-    "price": 420,
+    "price": 450,
     "unit": "200ml",
     "image": null,
     "active": true,
@@ -720,7 +720,7 @@
     "code": "916",
     "name": "Nescau quente ou gelado",
     "description": "",
-    "price": 880,
+    "price": 990,
     "unit": "200ml",
     "image": null,
     "active": true,
@@ -769,7 +769,7 @@
     "code": "954",
     "name": "Café com Leite",
     "description": "",
-    "price": 700,
+    "price": 750,
     "unit": "150ml",
     "image": null,
     "active": true,
@@ -814,7 +814,7 @@
     "code": "904",
     "name": "Café expresso",
     "description": "",
-    "price": 590,
+    "price": 650,
     "unit": "50ml",
     "image": null,
     "active": true,
@@ -829,7 +829,7 @@
     "code": "940",
     "name": "Café macchiato",
     "description": "(1 cápsula de café expresso, leite vaporizado)",
-    "price": 750,
+    "price": 800,
     "unit": "",
     "image": null,
     "active": true,
@@ -844,7 +844,7 @@
     "code": "939",
     "name": "Expresso latte",
     "description": "(2 cápsulas de café expresso e leite vaporizado)",
-    "price": 1350,
+    "price": 1490,
     "unit": "50ml",
     "image": null,
     "active": true,
@@ -859,7 +859,7 @@
     "code": "941",
     "name": "Café canelinha",
     "description": "(1 cápsula de café expresso, leite vaporizado e canela em pó)",
-    "price": 1050,
+    "price": 1090,
     "unit": "",
     "image": null,
     "active": true,
@@ -874,7 +874,7 @@
     "code": "942",
     "name": "Café mocha",
     "description": "(chocolate, 1 cápsula de café expresso e leite vaporizado)",
-    "price": 1050,
+    "price": 1150,
     "unit": "150ml",
     "image": null,
     "active": true,
@@ -889,7 +889,7 @@
     "code": "948",
     "name": "Frapê de cappuccino",
     "description": "",
-    "price": 1680,
+    "price": 1790,
     "unit": "",
     "image": null,
     "active": true,
@@ -904,7 +904,7 @@
     "code": "944",
     "name": "Chocolate quente",
     "description": "",
-    "price": 1350,
+    "price": 1490,
     "unit": "",
     "image": null,
     "active": true,
@@ -919,7 +919,7 @@
     "code": "949",
     "name": "Frapê de chocolate",
     "description": "",
-    "price": 1680,
+    "price": 1790,
     "unit": "",
     "image": null,
     "active": true,
@@ -949,7 +949,7 @@
     "code": "946",
     "name": "Chá de hibisco com essência de limão-siciliano",
     "description": "",
-    "price": 1500,
+    "price": 1650,
     "unit": "",
     "image": null,
     "active": true,
@@ -964,7 +964,7 @@
     "code": "950",
     "name": "Chá expresso quente",
     "description": "",
-    "price": 590,
+    "price": 650,
     "unit": "",
     "image": null,
     "active": true,
@@ -1024,7 +1024,7 @@
     "code": "811",
     "name": "Massa natural",
     "description": "",
-    "price": 700,
+    "price": 750,
     "unit": "",
     "image": null,
     "active": true,
@@ -1040,92 +1040,92 @@
           {
             "id": "e88d5d7e-34f0-57f2-9404-6b8f83ee0400",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "b004acac-8d00-52aa-9042-386d1dc45118",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "96c3e7e5-e677-53f2-a39b-3a74a585a67d",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "486c15a7-24f4-5a92-a4fc-a451514021de",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "e5dc2bda-f0db-5aa9-bd59-52fe2d16ef26",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "de0202bc-09d8-5885-9cfc-613f64cf8cea",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "234c1530-f168-5cb2-b06f-5ba5b8884f72",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "b7025d2b-8a41-5959-a7cf-cbd1c291486a",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "c138d669-1ecc-589a-b08e-c777b4db7ba0",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "0fd6e2c5-1f6e-58ba-8b3f-52e77224438f",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "0792b3f5-30be-52a1-a724-c9e98b6e10ad",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "96bf0316-521b-523a-bdb7-398ea58f5041",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "66755fba-9d2f-59df-ad03-92b9589b218e",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "b05d5633-812a-53e9-ae29-4f91791cbbd8",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "8f263f14-5dfa-51a2-aede-5abe8c3787f2",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "549a6fe1-2ce1-5160-91f8-49657f588577",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "3002fa8c-2d65-58fa-8d72-d18bdd48483c",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "a8aba5be-3e1c-5fe0-8c17-29258ae3ed86",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -1138,7 +1138,7 @@
     "code": "825",
     "name": "Com leite de coco",
     "description": "",
-    "price": 850,
+    "price": 900,
     "unit": "",
     "image": null,
     "active": true,
@@ -1154,92 +1154,92 @@
           {
             "id": "18387fbe-53b6-5229-ba38-910d16240037",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "1364edfc-fa69-5fa5-bc42-c89f1b12b0e3",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "56d67d99-3d3a-5010-a3b7-cbcc09b197fd",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "2ad84863-9ef9-54f6-840f-b791beeb6fbd",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "fb7587c6-7aa4-5319-867f-0c105a3d7036",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "9892efbb-0065-5f2b-bf24-06f5dbebb8c7",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "5675c2b2-2225-5d5c-bb58-997b8faad0a4",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "cd14f88a-4ff8-5cd7-a58b-a72662e920b5",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "64f40fc8-52a2-52f8-8782-2def80d9acad",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "b70a901d-4b6c-5fa0-b520-cb5b5cfcb8c9",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "2c153c70-d6f7-5198-8d36-2391e2f8e103",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "b823705f-2ff1-5e71-abdf-ebbfec2ad979",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "c6fc266d-76b1-5289-a987-4ace16de5901",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "f715a68b-e7aa-5523-aa93-2a7617c07f98",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "2025f13d-2fd4-536b-aa17-dd73b2570534",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "8d7b4f95-a326-5cfe-8584-f6dac38f3fa7",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "e19d2b07-6efa-57e8-8c49-3108f6cb56f0",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "22e5d448-c240-515c-a5e7-c28ca9558d35",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -1252,7 +1252,7 @@
     "code": "809",
     "name": "Com margarina",
     "description": "",
-    "price": 680,
+    "price": 800,
     "unit": "",
     "image": null,
     "active": true,
@@ -1268,92 +1268,92 @@
           {
             "id": "25a5211c-79de-5872-87e1-e409b68fd38e",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "18d6e163-e8e5-542e-b988-3a5fe00e8181",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "b10ef97b-5a0a-5bb4-95ff-2e7124aa81c3",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "e9c1363e-c1f7-5a80-8fc1-a2f58a0631ed",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "2a995aec-e56e-54ad-8f16-d8eb2002a360",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "edc4f4a9-52ea-5613-b62c-0126458dfa6b",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "d8ece0dd-dee2-5807-8edb-51405940d37c",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "fd4614fd-1d83-573a-8925-a12e3686979b",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "dabdd0ad-2fcc-5afe-a744-6fb7ba0c33f8",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "0155452e-cec0-5cb2-a8f1-f62df3aefc41",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "e78f8505-e0f3-5bde-9883-46d96c4fe5f5",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "abaac85f-3286-50b3-bd1b-84aff5357c1f",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "09457c07-b22d-5d24-9ebd-1e4872d4dbf0",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "c2ad83a7-336a-56a5-892c-2e0c229feee0",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "d7eec380-e182-50cc-ab5d-d2593bdcda9c",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "14fa0c9b-f4d4-5cf0-880f-fdcfbc5e6f88",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "1a155284-fdb8-574a-bba0-1b82f883e4ab",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "edfadf3a-d142-53c9-ab4e-af3bc78b9493",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -1366,7 +1366,7 @@
     "code": "801",
     "name": "Com amendoins",
     "description": "",
-    "price": 890,
+    "price": 950,
     "unit": "",
     "image": null,
     "active": true,
@@ -1382,92 +1382,92 @@
           {
             "id": "52cf9e8d-5309-5fbf-88be-2028eca3a52e",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "9d4de39a-45dc-56fb-96b9-60fc0946fe07",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "42941a32-bdd6-5476-b8fd-896caec5bb38",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "4e279fe0-dc85-5e23-a134-ce220ee86cd0",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "ce7900d9-40b8-5983-b5c6-faa9ad6e62b2",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "62f49151-f17e-58c0-99b1-94dcbe4619e8",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "76746c77-63b7-5c7b-aa95-75594dc4ffff",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "f8938cf5-c4e1-59e8-9193-37c85a4b72c3",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "702b846a-b416-567b-80a1-652a049c94db",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "cf53a329-adc1-5fcb-b45f-87621da4e4cb",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "9304b4b3-2253-5308-b9d8-777f05b2b70b",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "e7de6939-369b-584e-b359-e655c1e027be",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "fa2cb098-f6a0-52dc-b6fe-3947e97ba793",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "9852b970-ed9e-53f4-b39d-dc700c6e5d98",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "9effdff1-c154-5c65-a551-20f0f8479fcc",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "8c4cac65-2394-5984-85e5-ed74aeecad10",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "4b692161-70fe-5edf-8525-6615a5a81932",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "67388d8e-032f-5ffe-8dcf-c4b21bbf497b",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -1480,7 +1480,7 @@
     "code": "830",
     "name": "Com manteiga",
     "description": "",
-    "price": 850,
+    "price": 900,
     "unit": "",
     "image": null,
     "active": true,
@@ -1496,92 +1496,92 @@
           {
             "id": "ec2eef62-d676-59ea-b3c3-fa35d86ffd12",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "1e1c80a5-a722-5b07-b13f-929ff446deb4",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "b4b5ab7c-89d2-5349-b6e4-dc019f7d4de3",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "625e39da-0e8e-55fe-b2fc-d810ccf6f631",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "d787c94a-af31-58b2-af3a-cf80e692ed17",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "b6ab427a-957a-5e23-b69c-90a47be0fcf3",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "0da4340c-bc6a-59cf-ac9b-257d1bc16bb0",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "8970dd72-d101-55f7-a630-44d2afb111a4",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "e45a284e-57e7-59ac-81f2-13bcd1b29d48",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "f71a6450-4507-51d1-bd26-b0abe36420a1",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "0a5c5b24-0933-5a74-bd30-327468ec5674",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "29abc6ec-7fb8-5269-be7b-3a483bd7c9a7",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "0a89c71d-0d01-5356-b1d7-f7fbe8186528",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "a25d8931-9380-5e59-87e1-e55eeaa77883",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "db7f4c2b-25fc-5510-a647-7af4f3004b5e",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "70fb368c-b1b0-5f87-a497-89a8919a4198",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "1a797ca3-86f9-55bc-82b0-30f166270074",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "294cac6d-fe67-542f-a580-367cab92a3b7",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -1594,7 +1594,7 @@
     "code": "838",
     "name": "Com castanha de caju",
     "description": "",
-    "price": 1000,
+    "price": 1100,
     "unit": "",
     "image": null,
     "active": true,
@@ -1610,92 +1610,92 @@
           {
             "id": "1f8419d1-4640-53e3-907f-1f7426c0ec94",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "cc0df21f-1d4a-56c0-b729-b15b986f99cd",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "cbf4e3f1-8dba-5cc1-9787-37ccb40d91c2",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "d836b068-8378-58e6-9b19-7502674be550",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "ac34572d-2cd2-5ab4-9889-b69f7feed7d5",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "8cfc8661-64f7-5a4d-8b42-2d5f7885b05f",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "415da165-e998-59bd-ae16-c8234707c3a5",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "12a08755-5ce8-527d-9df8-b7e88162397f",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "f4a86205-879b-5656-b717-feea220af4aa",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "554963d6-47d6-51ac-a1e2-74c9b0fbab6b",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "ea4be782-1949-5c1b-ac4a-e10fefb5e780",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "7f93e7b5-94db-53ef-90dc-1d9b9ea63cca",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "ecc85a99-217d-5ed0-a35a-9a36acad57af",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "be383f85-0246-572c-a347-2b0e2c6401a1",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "76bb1e9c-da55-5db3-b4ec-61269c6d9cb7",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "a2975c0b-eb55-596a-83c7-5509927e363f",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "34f127af-4840-5930-81b9-ec95004ccf6c",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "4261853c-4051-5afd-ac6c-5dbe75ad5872",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -1708,7 +1708,7 @@
     "code": "810",
     "name": "Com manteiga da terra",
     "description": "",
-    "price": 850,
+    "price": 900,
     "unit": "",
     "image": null,
     "active": true,
@@ -1724,92 +1724,92 @@
           {
             "id": "463ed1ff-f65d-5b3c-b006-7dbecffd7b97",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "8e8c6046-1ec6-56c6-8a5c-0e81819349ce",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "dd2012b6-0cbb-50bf-913b-68caff3f1d8c",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "31f90488-1fdb-5578-924b-15a75dd9c8a5",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "f2d56363-96a9-59e7-94fa-926a6a876618",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "172a55c1-f6ef-5141-8c1f-7ccd51402c44",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "4e6fd852-77d0-5f06-af71-8c22dc968525",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "94b57141-869d-55dd-bdd5-6450abb4f283",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "6510d7c2-e517-5115-8667-c955f0a9d093",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "c8ae7ae6-8979-5dc0-b008-75cbf14b601e",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "dadc247a-8ec6-519c-86e8-6dfc75d963df",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "9b7bd401-c872-523e-b838-0301814b6f65",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "c8d1d432-11e2-5d0f-b7a5-a5eba4039211",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "2fe6ed93-8f88-5b4d-87e1-a92e2049b0dc",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "90d5205c-c852-524c-8ea0-4e44557b73a7",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "553d6719-8fb9-5848-a2c6-c6c97b74ec0f",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "026929b9-9cf4-5e45-950a-acbac3316489",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "cd7c4962-b9d7-51ee-a06c-561d80cc23aa",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -1822,7 +1822,7 @@
     "code": "826",
     "name": "Crocante com coco",
     "description": "",
-    "price": 950,
+    "price": 1050,
     "unit": "",
     "image": null,
     "active": true,
@@ -1838,92 +1838,92 @@
           {
             "id": "9fec733f-62d5-5a6c-9e33-efb8606827da",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "519a2d3a-849e-519c-85a8-07c1a172d256",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "aa82b18a-bb1e-545c-b377-0c791dea61f1",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "5c7f2edb-4a89-5e09-8812-995bdec10d46",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "f6b8a21c-6eec-503e-a7f6-2945044aa972",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "2a7ea206-cb4b-51fe-9ab1-09c2f73c014e",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "d880eaab-f4cc-5e71-80f6-326bdfa91afc",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "097fed70-c1e0-5ee2-bccb-d31b8e081474",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "a5eaf50f-77e3-53a2-b9e0-893dc574b3f9",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "63f243d2-12ee-5b4b-92a6-a93aba5e4aec",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "db6c2406-5f9f-5a03-8949-2e27af819bbc",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "b70f5112-5dd7-50a4-a3dd-914b33771f44",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "5ab3b5cd-87d9-5ef8-8fb6-23a43bf8f326",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "a5dd5e0e-9ed4-55b1-971f-99710aea3720",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "3646ff1c-e111-59fa-904e-2464c59f80c2",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "8aece3fc-3818-5835-844c-e3767f13e00b",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "e88db2cc-47c3-5705-9332-4f2e8b62e0f1",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "c29f2796-53ce-54d9-a37c-7016cfa4c02f",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -1936,7 +1936,7 @@
     "code": "814",
     "name": "Com chia e linhaça",
     "description": "",
-    "price": 880,
+    "price": 950,
     "unit": "",
     "image": null,
     "active": true,
@@ -1952,92 +1952,92 @@
           {
             "id": "f51dee11-8dd1-55a3-a41b-e6d4a47697d3",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "3916b7d0-5be0-5623-8345-88ce42806224",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "153b0976-5c0b-5318-b364-80fb608082f1",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "14b26c18-e5d0-5b9d-abd3-d1a07b70f4cb",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "9af335ba-14a9-5e03-9d9d-89f97136fd5f",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "c41c213a-be2b-5bc8-82b7-4c5e15791976",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "801e32ba-ba03-5282-ad09-9970c5b76f57",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "8ff92626-59db-5a57-ae26-9aabfe287fcc",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "3937b01c-c5b1-5375-a5b2-320a795ff979",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "dfc9b8af-a048-5191-b9bd-c8e4ed1edb0a",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "d4a5bc62-b9fc-58d8-b0fc-9ed5b7a95a00",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "1de1cec0-c835-54eb-aa51-ba69928b2605",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "c801ed05-2cc1-5c0c-a71b-1ba96f2bfddd",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "605cc227-9a16-5ec3-b665-bcce86985be8",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "28dd170b-cd1d-5abe-a6c4-69546d490534",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "ee956b42-68e4-5126-add2-84d077328557",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "52d0c4af-7514-5b60-b8df-7c5c9aa8c791",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "7f439a41-5cd2-5385-b9a0-d8845f8ea7dc",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2066,92 +2066,92 @@
           {
             "id": "7d90b91d-d21b-56d7-a696-00418020f6bd",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "881ad9fd-ccba-5e4b-bf0c-959ec4c60cbb",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "d3b20ce8-4c21-50b2-b54d-7975e2bd80d6",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "f22b410a-d411-59eb-bf7c-37e28141b6f0",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "e77ab418-92fb-5295-acd1-ded9b626410f",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "54c8db9b-3852-5fbc-a78e-b8f47c7c8672",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "a9c6badc-6ea9-507a-a207-bbbdbb8b14cd",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "0d10a539-3f4d-5de0-bb7c-c9d98d55b46d",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "35fd8531-2b8e-5edd-8325-acd24c058172",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "45e44766-d2e0-589c-b013-ba4cc6836921",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "e9c95e6c-8261-5bd0-8fde-e13eac815d95",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "53932cf7-5f44-5b75-b26c-48d3aba034ba",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "bcae3773-aeae-5ca2-9a3d-6d502b7da56c",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "48745f44-75e8-54a5-81e8-f854184c8391",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "5607e1f4-8ea7-501e-826d-f9e072fa95cb",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "5611cc50-b2a7-5848-81dd-72faa54abd36",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "322c18c9-85f4-5ec4-aabb-c31896283ed2",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "59efd125-fe5c-5a6f-8c6a-2059720e44f8",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2164,7 +2164,7 @@
     "code": "931",
     "name": "Tapioca redonda",
     "description": "",
-    "price": 480,
+    "price": 580,
     "unit": "",
     "image": null,
     "active": true,
@@ -2180,92 +2180,92 @@
           {
             "id": "d875a9ba-7880-500a-934c-425d14b4a017",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "c377744d-7778-5a68-a5b6-e7c990ca175d",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "af014517-3044-516e-8c3f-3b738709186b",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "0ed0ead3-5e3f-5f4a-afa0-7943d01ed0bc",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "ee16f357-e658-5e87-8a1e-7458cd30de43",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "e117d84c-4421-5a7c-b55a-922c63313cd4",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "a32cc94f-c396-57f1-bb1c-192c1a829fde",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "8a6eb3ae-7a8a-577c-aea2-07c080b27959",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "e51f8fab-9546-5cad-a3a8-7ab9b5c22b40",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "3bbde347-27ba-51c3-9157-b45c770a1eb3",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "1aabe283-1d8f-55d3-bcd3-899c3b912fa0",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "11e46f44-999c-594d-9332-e00eda718f78",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "0b405abf-9af2-51fd-9ac9-2c180dad9fac",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "a2c25bdc-3ac9-5bea-820b-9ea629901dfd",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "418f2539-fc18-5080-b5be-f665a3485891",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "e6345530-fd16-55fe-86de-14947e1eccec",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "174e1fe9-aed1-5f59-8cc6-d3d4de2f1b7b",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "75c47c4a-eff2-5518-8fbd-fe261d22da09",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2278,7 +2278,7 @@
     "code": "877",
     "name": "Banana em molho de canela",
     "description": "",
-    "price": 1310,
+    "price": 1390,
     "unit": "",
     "image": null,
     "active": true,
@@ -2294,92 +2294,92 @@
           {
             "id": "9151726b-57eb-5c71-9b0b-43e3034f1a98",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "a3963004-ab1b-5c4c-beea-d9a8756d9c33",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "f3a024c3-5a65-504c-b718-327d1d03b310",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "4157e6c8-8675-50d5-90a7-997b1f1a2f40",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "dede9755-5994-54fe-940d-3623af34726e",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "c5bf14f4-c8a0-5477-b2b2-309d2ad47c9a",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "2b73fedb-ecb1-5a78-8ac4-5131d23dbb76",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "22bbe4b8-beb1-5a90-8efc-70581d3ecb48",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "1a83f6e4-fc54-5c5c-8d71-3721870b2022",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "c8c74a3b-0798-59ca-af54-6a61b78d6dc6",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "c4efaac4-c281-5049-ba75-f2cb78cd6201",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "64e4f154-b6e9-54e6-80f8-70b0b1741e3a",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "cf6545e9-8a31-5474-9e73-47d8694c98af",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "24a615e0-1e0d-543d-863a-df0c84348674",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "03cfe08e-bd43-565f-80a6-d9d66a2f6465",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "15b02036-fe97-55b9-8435-b00cadb3bd5f",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "89a398cd-53b2-5ddb-94d9-6dd44eaf11a0",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "26985a11-e1c0-5364-b263-8aaa2b73ab03",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2392,7 +2392,7 @@
     "code": "813",
     "name": "Doce de leite",
     "description": "",
-    "price": 1200,
+    "price": 1300,
     "unit": "",
     "image": null,
     "active": true,
@@ -2408,92 +2408,92 @@
           {
             "id": "fbfacf50-8045-5cf8-b12d-cac7283689de",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "7fdac513-557c-5477-90ae-ce23a081a82c",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "6a63334b-241c-5506-bad9-5e312130d1f8",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "fef5eb6a-b462-5ca8-85e0-5c8276d413eb",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "5be09c40-8ce4-541f-9910-15359dc57b01",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "ace94ed7-e13b-5d65-9605-a26aa01660ae",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "ec42bf94-1325-50a5-810a-6b04b8c5d6fe",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "462c7e2b-9425-52a2-9e35-036aca5b2f47",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "00830a74-4c25-5349-9ae1-0d0717ca50c3",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "6176ee72-96b9-58be-8d30-1a590c656358",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "df4a2d49-1522-5d26-904d-0ab3b83244a0",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "b48c75f8-3f41-5e4f-a518-3496fe245735",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "f72479c2-7d4f-53a7-83a5-9381462de5d5",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "5c525219-442f-5e92-9bd9-f2e103d6e668",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "e9347ccf-cbd9-5de2-bd1a-a8ea2e6cb5a0",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "203ab4cb-a35d-50d2-b015-33f71016abd9",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "34035280-050c-523e-82dd-599368908522",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "53cc7cc8-6bfe-5874-ae8c-3b69baf17a31",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2506,7 +2506,7 @@
     "code": "819",
     "name": "Banana caramelo e queijo",
     "description": "",
-    "price": 1950,
+    "price": 2080,
     "unit": "",
     "image": null,
     "active": true,
@@ -2522,92 +2522,92 @@
           {
             "id": "f52aa285-6427-5053-8916-e1585148073f",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "79ae9185-3dd7-53d6-b035-d7537f5865d3",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "97df63c8-bd5e-563b-a69f-0c6b060c9d89",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "cb93cb18-b568-5fee-8fc1-2537cf1e85fe",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "7d257f79-e7bc-5ecd-b379-359413e0c825",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "4ce94ec8-90b6-5c79-a965-a373a46c5305",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "9e26bbe7-ac04-56bb-920a-0a00ce72416f",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "4b363a9d-f6ec-5e4d-b830-175ed17ea6a6",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "23d0403e-3d54-5b47-9d26-c77ae96a0868",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "eaf3b8fb-3d1a-5347-a450-955b68f41205",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "ff7aa7d0-23dc-555b-9944-8e92741b94bb",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "7d109cef-d6ff-5df5-a808-ed13410c09a9",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "0ce35c7d-113f-572b-9f8c-e29d1fa09dd6",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "10384bc4-1c33-5ff4-afc8-df0d580d94a5",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "ef9a1ead-6b11-5a02-9977-76d5587efb6b",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "bbbb33a6-67cf-5450-a721-b40811d3775d",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "2ef7f12d-b0ba-5d1b-ad87-8b4ab875351b",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "b04b4f83-87f6-5d08-b2a9-e19a4b6427fa",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2620,7 +2620,7 @@
     "code": "871",
     "name": "Mel de engenho e queijo",
     "description": "",
-    "price": 1250,
+    "price": 1350,
     "unit": "",
     "image": null,
     "active": true,
@@ -2636,92 +2636,92 @@
           {
             "id": "e112b6cd-7b41-5b6b-acb5-d1199d429497",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "dc910d46-7b48-53d0-9476-5484afce0394",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "90227876-04e2-5de4-9fb8-e18e5dd91534",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "27b81522-05c3-5819-b1b4-2951dcec8fb1",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "24a8ac37-5e12-503c-981b-ddcb0e0705aa",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "4fe9e35f-f0ef-598d-bfa4-e0e522e07056",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "706e5f79-9cb9-5c98-8922-455faa47a853",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "d8e415bd-2d19-5b0a-a15b-786d8570ed9a",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "91c88108-97f6-502a-8a85-8d766e98f501",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "81b92a2d-3fd8-5068-9665-1f2530be2d29",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "bdd10c83-adfa-5cd8-baaa-48dfa4b62be1",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "c487a145-d860-5f87-bd03-4d786a11e536",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "2a7eb4ba-1cf3-57d2-8c72-914343ec2ff6",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "93f8fc31-666c-5a21-a856-1723a2e9f2df",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "7c63f467-5ea5-5553-8f62-a4e2f154dfa1",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "841e575c-4588-5c01-850e-3562977ab3c8",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "9dcb3a22-4971-5a32-88b5-1fb6a76aef07",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "3f9176c0-ea6a-5e08-8b72-9b4eb6e82f9a",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2734,7 +2734,7 @@
     "code": "872",
     "name": "Rapadura e queijo ralado",
     "description": "",
-    "price": 1290,
+    "price": 1380,
     "unit": "",
     "image": null,
     "active": true,
@@ -2750,92 +2750,92 @@
           {
             "id": "74182c0a-d559-5494-9727-2c6ca190a6c2",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "bd398c1d-16ce-50f8-8a64-bb5bac91eaf4",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "380aae2f-713b-513c-b2ee-92757ac84b2e",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "3e7346fb-ccab-5c6b-b00c-e4ede24ae9c4",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "2c96dcde-0658-53b7-aae9-ea0a9779bac2",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "a62a4efd-d658-5293-b83a-ae68899e73b7",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "7609b592-39ac-5f81-b5cc-e6470845367c",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "6f914263-6f49-5991-97fb-0972acb34fb8",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "9a0e0a66-00a6-5e20-82d9-e37ca41efa7a",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "c7dd2098-3889-5410-a53d-579f0ba96cac",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "9fcba874-0b2b-55e6-8fe9-4786bdecf78c",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "df4500e8-a769-5d31-9f73-e652c0c50e2d",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "2fff07ad-c7b1-57f8-9090-92ad8a3d943a",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "2b9f3725-29b4-5e90-810f-f9dfed3b11a0",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "afa8b4a6-8906-5d83-80e6-156637a43f15",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "253e36f5-d3c0-53de-9048-e2514fd26bfb",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "ee32d750-fad9-5930-9be0-20d2d808e8fc",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "15f7e54a-6c12-5bb7-93e9-c744428f7546",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2848,7 +2848,7 @@
     "code": "828",
     "name": "Nutella",
     "description": "",
-    "price": 1450,
+    "price": 1650,
     "unit": "",
     "image": null,
     "active": true,
@@ -2864,92 +2864,92 @@
           {
             "id": "2f28bdf4-46cd-5068-b508-0b59ad5b092c",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "ba3ab51e-7818-5849-92aa-a53f0a7be12a",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "d5e74cc1-00f5-5e8b-abd7-50714a1d8c2c",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "92651bda-4e3b-5035-8238-10f702e98995",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "abdbddef-c342-5fce-a928-919dbf5a833a",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "78de00aa-f2ae-5a5f-b58e-65954b4e947d",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "606dd5f1-f2e2-50f1-a097-2bea4976f096",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "e044ed9f-1d70-55e1-b220-a14400f3d3f8",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "d2619758-f9e7-5ff4-8075-e8d3ae55185c",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "ce50a56e-e994-5898-82e5-f0ecf4d5574a",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "12171d98-e017-57c4-9faf-89730939689a",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "5b93de56-2a00-54d5-b660-37eddec355a3",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "3d7a16cd-8625-5456-ab5e-5c5b6c91afef",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "369a1489-b06f-5b7c-ad96-0357d609e604",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "cb117a2c-392a-5a46-b81b-61433da9f2ee",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "fa93420e-473c-5b8d-b1b8-4c4f8067b071",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "a1af5f8b-4adf-522a-a61b-3dbe6bc1a14e",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "ccb9d3cc-1e7a-5704-8085-21d5244c8977",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -2962,7 +2962,7 @@
     "code": "812",
     "name": "Chocolate",
     "description": "",
-    "price": 1100,
+    "price": 1200,
     "unit": "",
     "image": null,
     "active": true,
@@ -2978,92 +2978,92 @@
           {
             "id": "082e21fe-0e48-5e6a-abbb-ba9de2465f35",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "2e86e21c-872a-52d9-8477-251af7136623",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "f8a07773-19ff-5876-9444-7aa7dee5c17b",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "1f76c4a8-08c3-5d64-b097-234406892403",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "fe2e0fec-061b-5c82-9509-9dcde31a2d71",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "75ff6e97-f3bf-587e-b8a8-d070d4fcb6db",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "6e1d0fdd-1f2d-5107-8c91-9f08c51d7b70",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "de934733-05e8-57e9-bb65-771574162200",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "ad802534-5735-5907-807e-c93f95c8f2b8",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "d2711a6b-2b5c-5e3c-980e-9b37300d5ef0",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "a2505b6f-6950-540e-afee-62d17043d9af",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "bf7fdaeb-26a3-5d15-ac0e-e3e7093df722",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "20c718fb-73b1-5c04-9bd7-ff34973a5bd3",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "dc88b42f-b696-5b47-8096-699e5bb12718",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "8087abdb-aae1-529c-be8a-a8d1d6effcd0",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "cd6513bd-2fc7-56d9-b3c1-76b6ae615ef2",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "e4350ad3-82b3-5152-aedf-07bc5c851e66",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "4d039696-832c-5edc-94e2-7c09b1f234ad",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -3076,7 +3076,7 @@
     "code": "879",
     "name": "Coco e banana",
     "description": "",
-    "price": 1000,
+    "price": 1100,
     "unit": "",
     "image": null,
     "active": true,
@@ -3092,92 +3092,92 @@
           {
             "id": "9263f223-70af-50f4-833e-33d19a13a45c",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "93d60547-79fe-5ec4-aa58-5ff4355d52fd",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "23ed9c48-9a08-5814-a128-bc297eaadfea",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "d6ebf5f5-76f0-5924-b74d-d52ba3b84e5d",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "efaccf69-6e69-5ace-b407-eb20fe92d4b1",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "80860adf-214c-5ac0-9c10-609d7b1e01a3",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "a4527982-fa2a-5364-a642-37a20ab7a232",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "61f5244c-e031-5852-904b-ab9129ef7015",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "17b61424-e04c-5a01-8b42-efd1d200b682",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "04924e84-0af6-5beb-aea5-f0f44c84da02",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "7dcad8ea-89b9-58fe-becf-5123d7ea9474",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "781b8a29-d5f8-5cf1-954c-8988085da0f1",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "33738b8d-c40e-597c-a541-2a7f385b8e28",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "abea9c73-d674-5a5e-80ca-b61ff087a65e",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "7d0cf0f8-d20d-5dcb-a86b-11144e09ee4f",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "b1dad915-1f1f-5d2d-8d78-10706753ddaf",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "a1e452ff-fffa-54ab-92d7-01f7fad4c827",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "e76bb9ef-0c9e-551e-8ae5-675a206e71ba",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -3190,7 +3190,7 @@
     "code": "836",
     "name": "Crepe Fit natural",
     "description": "(zero lactose e zero glúten)",
-    "price": 1150,
+    "price": 1250,
     "unit": "",
     "image": null,
     "active": true,
@@ -3206,92 +3206,92 @@
           {
             "id": "13518e9a-db6f-563c-9019-0857da9dfa26",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "e1ca3254-1914-5f0d-8935-1c0ca1931489",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "78f55dea-7d4e-5c2c-9f74-fa7fe4f03b3b",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "5019f8a4-b7e4-5c14-a123-bc78d6196ff2",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "fafc4925-7409-556b-8ce2-6af61952d108",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "7c8041c1-1ffb-57bb-9cc3-5ee6d4b18626",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "d46ee019-dc89-59a0-9dce-11f17be25634",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "9822c24e-5427-5b10-ba9d-89c7e4c4686c",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "dbd5d3fa-d460-55d2-8aa1-ae431a019181",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "0ee8a5c8-4602-5935-a154-8ae8b130b2fc",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "2f85eb78-b301-5673-8866-211b1d6bca63",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "1bf73b48-d3a3-51a7-9f1b-6544d0bfdee5",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "e808bfb6-8f54-5a52-bc27-c4afe6561e18",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "3211f736-80a5-5b14-9fbd-71e74640f6eb",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "5b0b489b-7303-5575-86e8-4581bf379d7c",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "b6bc57f2-29b0-5764-8a8b-5f770d22c637",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "e7e847f7-0178-53ca-a6f5-45e770c57c51",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "57938b41-cf33-5d10-ac5a-6b502b737d25",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -3304,7 +3304,7 @@
     "code": "837",
     "name": "Crepe Recheada com tomate picado, milho verde e orégano",
     "description": "",
-    "price": 1270,
+    "price": 1350,
     "unit": "",
     "image": null,
     "active": true,
@@ -3320,92 +3320,92 @@
           {
             "id": "763b4ebf-f98e-5588-928f-d97e4175ca3f",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "af91dba9-3e55-517f-b6d6-e5842b438c12",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "862455c7-bbf6-5ab6-b708-8b3ed646e646",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "5c121c96-e7f0-5929-a6f8-b43a1e54d3fa",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "66f37783-3f6d-5cc6-8ea6-15bd09a10786",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "0bd41896-9803-5bcd-8642-4076bee891e8",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "9c70d571-9bc8-5e33-92bd-eb86c00d5ff4",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "3143b7ba-ddf9-51d0-82d9-984aa2b7324a",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "ce4d8429-3c61-5806-b027-4b1373581c75",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "1ea59417-c7f1-5bf6-9bc5-cdcbc15abf6a",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "b1987dbf-6452-58c0-b430-131cc51a6bb2",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "0aecfd46-f921-567e-b8a7-9d191c704018",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "c5c0f57c-3174-575d-84e7-88c2c2d2ca73",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "47ca66a3-b126-5a08-b43b-7706d0a7e318",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "558c60d1-d0b5-58c5-b8b3-cb62a7b95f84",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "ed517a83-a833-50f3-bce9-f8f1a3a5cc01",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "6b898181-07ef-517d-8314-94d82b60ca90",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "13c5d5ab-68b3-5275-83fb-4a9841264531",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -3418,7 +3418,7 @@
     "code": "832",
     "name": "Crepioca Fit banana com canela",
     "description": "(zero lactose e zero glúten)",
-    "price": 1450,
+    "price": 1550,
     "unit": "",
     "image": null,
     "active": true,
@@ -3434,92 +3434,92 @@
           {
             "id": "c7d16026-7d02-56b0-9ebc-e9ce6aaff515",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "6c8ea02a-43a4-53b1-9083-36ca29db4ccb",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "0e6e822e-8067-5230-98d9-4f3559e17abf",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "a085f002-380c-5ae8-bffd-4e180ab1ee49",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "85ae98c4-c78c-5a78-9745-c2fecf567778",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "bfbbb396-c289-54d1-867d-011366a68835",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "5f80ca39-9ad0-5bc6-a8f5-21f9a8e3e64b",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "9fbb87d3-4d82-5a8a-90be-d6b031ccabbf",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "3be37c8b-fc46-5b60-8e93-901638223ebd",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "cb5e4f20-0cf0-5344-956b-87d4f8412946",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "5f1c3d10-cf46-5667-bc98-6f082c11419d",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "825a382a-ceb4-5df3-a03a-cee1a2232414",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "7e90e4ef-7551-5be8-9dba-234dc6cc0539",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "ab64cd61-1d98-5536-8c34-f52ae4ea7650",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "cb61388a-422c-5203-afae-3934611c4180",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "8f5fa3ba-1ca5-5351-99e5-69a0e5152bad",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "0c580d4b-a3ff-5b2d-aa28-0b8ca3fc0cd8",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "a236930f-c45f-5ca3-9ee2-4b4af878aa73",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -3532,7 +3532,7 @@
     "code": "833",
     "name": "Crepioca Recheada com queijo zero lactose, tomate e orégano",
     "description": "",
-    "price": 1670,
+    "price": 1850,
     "unit": "",
     "image": null,
     "active": true,
@@ -3548,92 +3548,92 @@
           {
             "id": "799bf859-e771-57b9-ade3-e6f485309725",
             "name": "Queijo coalho na chapa 70g",
-            "price": 770
+            "price": 820
           },
           {
             "id": "2dea40a4-4ad4-5013-981d-ec5bd469e047",
             "name": "Frango desfiado e milho verde 90g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "eb861c29-83f4-5e69-8610-9c1dec04d0ac",
             "name": "Queijo coalho in natura 70g",
-            "price": 660
+            "price": 720
           },
           {
             "id": "1e7d71f6-4966-511d-89c3-43ecba0b10d6",
             "name": "Filé suíno 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "99e6d224-f06f-5b54-9d51-b87bf7edaeb9",
             "name": "Creme de nata 50g",
-            "price": 550
+            "price": 590
           },
           {
             "id": "ce9fa318-d3f0-5834-9339-6cb8383cf650",
             "name": "Molho especial da casa 120g",
-            "price": 850
+            "price": 920
           },
           {
             "id": "2a69fde0-23ea-55c2-902a-69e2bd6342f2",
             "name": "Requeijão 50g",
-            "price": 700
+            "price": 750
           },
           {
             "id": "d1ea2800-a9dc-55ba-b994-9d49f7131b1b",
             "name": "Bife acebolado 90g",
-            "price": 1050
+            "price": 1120
           },
           {
             "id": "e544a439-65eb-548c-bd66-6d26bfc5e870",
             "name": "Ovo comum (01 und)",
-            "price": 490
+            "price": 520
           },
           {
             "id": "f2dd2805-314e-52bf-8f07-774a41902166",
             "name": "Bife ao molho 70g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "d9d3d7df-3726-50c8-99cd-1387918589be",
             "name": "Ovo caipira com bacon",
-            "price": 980
+            "price": 1050
           },
           {
             "id": "bab490e7-1423-51ad-9145-e0b49f795b4a",
             "name": "Pernil de carneiro 100g",
-            "price": 950
+            "price": 1020
           },
           {
             "id": "fbb0f98d-ef47-5f2b-a4b3-c052beed0f33",
             "name": "Ovo comum com bacon",
-            "price": 860
+            "price": 930
           },
           {
             "id": "6847c251-3fef-5e28-b13f-01e2a9f4b437",
             "name": "Salsicha em cubos ao molho tomate 90g",
-            "price": 750
+            "price": 850
           },
           {
             "id": "95073a09-68c3-506e-b07a-3ea9463354fd",
             "name": "Calabresa acebolada 60g",
-            "price": 750
+            "price": 790
           },
           {
             "id": "e522b786-ebe6-52ae-a644-2452d5a45fb7",
             "name": "Carne moída ao molho 120g",
-            "price": 1290
+            "price": 1350
           },
           {
             "id": "a216da69-d11a-5433-91a6-3533f809d576",
             "name": "Bacon 60g",
-            "price": 750
+            "price": 800
           },
           {
             "id": "4d0e4e61-b3d6-5371-b4cd-f1eefaa8caeb",
             "name": "Carne de sol 50g",
-            "price": 1350
+            "price": 1490
           }
         ]
       }
@@ -3646,7 +3646,7 @@
     "code": "862",
     "name": "Queijo coalho na chapa",
     "description": "",
-    "price": 770,
+    "price": 820,
     "unit": "70g",
     "image": null,
     "active": true,
@@ -3661,7 +3661,7 @@
     "code": "856",
     "name": "Frango desfiado e milho verde",
     "description": "",
-    "price": 850,
+    "price": 920,
     "unit": "90g",
     "image": null,
     "active": true,
@@ -3676,7 +3676,7 @@
     "code": "863",
     "name": "Queijo coalho in natura",
     "description": "",
-    "price": 660,
+    "price": 720,
     "unit": "70g",
     "image": null,
     "active": true,
@@ -3691,7 +3691,7 @@
     "code": "875",
     "name": "Filé suíno",
     "description": "",
-    "price": 950,
+    "price": 1020,
     "unit": "100g",
     "image": null,
     "active": true,
@@ -3706,7 +3706,7 @@
     "code": "873",
     "name": "Creme de nata",
     "description": "",
-    "price": 550,
+    "price": 590,
     "unit": "50g",
     "image": null,
     "active": true,
@@ -3721,7 +3721,7 @@
     "code": "881",
     "name": "Molho especial da casa",
     "description": "",
-    "price": 850,
+    "price": 920,
     "unit": "120g",
     "image": null,
     "active": true,
@@ -3736,7 +3736,7 @@
     "code": "847",
     "name": "Requeijão",
     "description": "",
-    "price": 700,
+    "price": 750,
     "unit": "50g",
     "image": null,
     "active": true,
@@ -3751,7 +3751,7 @@
     "code": "880",
     "name": "Bife acebolado",
     "description": "",
-    "price": 1050,
+    "price": 1120,
     "unit": "90g",
     "image": null,
     "active": true,
@@ -3766,7 +3766,7 @@
     "code": "917",
     "name": "Ovo comum",
     "description": "",
-    "price": 490,
+    "price": 520,
     "unit": "(01 und)",
     "image": null,
     "active": true,
@@ -3781,7 +3781,7 @@
     "code": "852",
     "name": "Bife ao molho",
     "description": "",
-    "price": 950,
+    "price": 1020,
     "unit": "70g",
     "image": null,
     "active": true,
@@ -3796,7 +3796,7 @@
     "code": "918",
     "name": "Ovo caipira com bacon",
     "description": "(01 ovo + bacon 60g )",
-    "price": 980,
+    "price": 1050,
     "unit": "",
     "image": null,
     "active": true,
@@ -3811,7 +3811,7 @@
     "code": "876",
     "name": "Pernil de carneiro",
     "description": "",
-    "price": 950,
+    "price": 1020,
     "unit": "100g",
     "image": null,
     "active": true,
@@ -3826,7 +3826,7 @@
     "code": "919",
     "name": "Ovo comum com bacon",
     "description": "(01 ovo + bacon 60g )",
-    "price": 860,
+    "price": 930,
     "unit": "",
     "image": null,
     "active": true,
@@ -3841,7 +3841,7 @@
     "code": "864",
     "name": "Salsicha em cubos ao molho tomate",
     "description": "",
-    "price": 750,
+    "price": 850,
     "unit": "90g",
     "image": null,
     "active": true,
@@ -3856,7 +3856,7 @@
     "code": "870",
     "name": "Calabresa acebolada",
     "description": "",
-    "price": 750,
+    "price": 790,
     "unit": "60g",
     "image": null,
     "active": true,
@@ -3871,7 +3871,7 @@
     "code": "800",
     "name": "Carne moída ao molho",
     "description": "",
-    "price": 1290,
+    "price": 1350,
     "unit": "120g",
     "image": null,
     "active": true,
@@ -3886,7 +3886,7 @@
     "code": "851",
     "name": "Bacon",
     "description": "",
-    "price": 750,
+    "price": 800,
     "unit": "60g",
     "image": null,
     "active": true,
@@ -3901,7 +3901,7 @@
     "code": "853",
     "name": "Carne de sol",
     "description": "",
-    "price": 1350,
+    "price": 1490,
     "unit": "50g",
     "image": null,
     "active": true,
@@ -3916,7 +3916,7 @@
     "code": "933",
     "name": "Pão simples",
     "description": "",
-    "price": 250,
+    "price": 270,
     "unit": "",
     "image": null,
     "active": true,
@@ -3931,7 +3931,7 @@
     "code": "1054",
     "name": "Croissant de carne de sol",
     "description": "",
-    "price": 1600,
+    "price": 1700,
     "unit": "",
     "image": null,
     "active": true,
@@ -3946,7 +3946,7 @@
     "code": "925",
     "name": "Pão na chapa",
     "description": "",
-    "price": 390,
+    "price": 420,
     "unit": "",
     "image": null,
     "active": true,
@@ -3961,7 +3961,7 @@
     "code": "1055",
     "name": "Croissant de frango",
     "description": "",
-    "price": 1600,
+    "price": 1700,
     "unit": "",
     "image": null,
     "active": true,
@@ -3976,7 +3976,7 @@
     "code": "1067",
     "name": "Pão de queijo",
     "description": "",
-    "price": 750,
+    "price": 820,
     "unit": "",
     "image": null,
     "active": true,
@@ -3991,7 +3991,7 @@
     "code": "1056",
     "name": "Croissant misto",
     "description": "",
-    "price": 1600,
+    "price": 1700,
     "unit": "",
     "image": null,
     "active": true,
@@ -4006,7 +4006,7 @@
     "code": "1023",
     "name": "Pão na chapa com manteiga",
     "description": "",
-    "price": 700,
+    "price": 760,
     "unit": "",
     "image": null,
     "active": true,
@@ -4021,7 +4021,7 @@
     "code": "1057",
     "name": "Croissant de queijo",
     "description": "",
-    "price": 1600,
+    "price": 1700,
     "unit": "",
     "image": null,
     "active": true,
@@ -4036,7 +4036,7 @@
     "code": "1060",
     "name": "Kibe",
     "description": "",
-    "price": 1450,
+    "price": 1560,
     "unit": "",
     "image": null,
     "active": true,
@@ -4051,7 +4051,7 @@
     "code": "1068",
     "name": "Pastel de carne assada",
     "description": "",
-    "price": 1150,
+    "price": 1250,
     "unit": "",
     "image": null,
     "active": true,
@@ -4066,7 +4066,7 @@
     "code": "1052",
     "name": "Coxinha de frango",
     "description": "",
-    "price": 1150,
+    "price": 1250,
     "unit": "",
     "image": null,
     "active": true,
@@ -4081,7 +4081,7 @@
     "code": "1069",
     "name": "Pastel de frango",
     "description": "",
-    "price": 1150,
+    "price": 1250,
     "unit": "",
     "image": null,
     "active": true,
@@ -4096,7 +4096,7 @@
     "code": "1072",
     "name": "Coxinha de carne de sol com requeijão",
     "description": "",
-    "price": 1590,
+    "price": 1690,
     "unit": "",
     "image": null,
     "active": true,
@@ -4111,7 +4111,7 @@
     "code": "1070",
     "name": "Pastel de queijo",
     "description": "",
-    "price": 1150,
+    "price": 1250,
     "unit": "",
     "image": null,
     "active": true,
@@ -4126,7 +4126,7 @@
     "code": "1053",
     "name": "Coxinha de frango com requeijão",
     "description": "",
-    "price": 1350,
+    "price": 1450,
     "unit": "",
     "image": null,
     "active": true,
@@ -4141,7 +4141,7 @@
     "code": "1110",
     "name": "Pastel de carne de sol",
     "description": "",
-    "price": 1350,
+    "price": 1450,
     "unit": "",
     "image": null,
     "active": true,
@@ -4156,7 +4156,7 @@
     "code": "1074",
     "name": "Empada de carne de sol com requeijão",
     "description": "",
-    "price": 1300,
+    "price": 1400,
     "unit": "",
     "image": null,
     "active": true,
@@ -4171,7 +4171,7 @@
     "code": "1111",
     "name": "Pastel misto",
     "description": "(queijo e presunto)",
-    "price": 1250,
+    "price": 1350,
     "unit": "",
     "image": null,
     "active": true,
@@ -4186,7 +4186,7 @@
     "code": "1058",
     "name": "Empada de frango",
     "description": "",
-    "price": 1050,
+    "price": 1130,
     "unit": "",
     "image": null,
     "active": true,
@@ -4231,7 +4231,7 @@
     "code": "1013",
     "name": "Sanduíche de ovo",
     "description": "(01 ovo) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 800,
+    "price": 860,
     "unit": "",
     "image": null,
     "active": true,
@@ -4275,7 +4275,7 @@
     "code": "1014",
     "name": "Sanduíche de presunto",
     "description": "(Presunto 120g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 990,
+    "price": 1090,
     "unit": "",
     "image": null,
     "active": true,
@@ -4319,7 +4319,7 @@
     "code": "1019",
     "name": "Sanduíche de pernil de carneiro",
     "description": "(pernil de carneiro 100g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1600,
+    "price": 1750,
     "unit": "",
     "image": null,
     "active": true,
@@ -4363,7 +4363,7 @@
     "code": "1010",
     "name": "Sanduíche de bife separado",
     "description": "(bife ao molho 120g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2250,
+    "price": 2450,
     "unit": "",
     "image": null,
     "active": true,
@@ -4407,7 +4407,7 @@
     "code": "1015",
     "name": "Sanduíche de queijo coalho",
     "description": "(Queijo coalho 70g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1200,
+    "price": 1300,
     "unit": "",
     "image": null,
     "active": true,
@@ -4451,7 +4451,7 @@
     "code": "1011",
     "name": "Sanduíche de frango",
     "description": "(filé de frango 100g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1590,
+    "price": 1700,
     "unit": "",
     "image": null,
     "active": true,
@@ -4495,7 +4495,7 @@
     "code": "1012",
     "name": "Sanduíche de filé bovino",
     "description": "(Filé bovino 100g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2550,
+    "price": 2790,
     "unit": "",
     "image": null,
     "active": true,
@@ -4539,7 +4539,7 @@
     "code": "1007",
     "name": "Hambúrguer",
     "description": "(Carne artesanal 100g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1690,
+    "price": 1850,
     "unit": "",
     "image": null,
     "active": true,
@@ -4583,7 +4583,7 @@
     "code": "1008",
     "name": "Misto quente",
     "description": "(queijo coalho 70g + presunto 35g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1390,
+    "price": 1470,
     "unit": "",
     "image": null,
     "active": true,
@@ -4627,7 +4627,7 @@
     "code": "1000",
     "name": "Americano",
     "description": "(Carne artesanal 100g, Queijo coalho 70g, presunto 35g e 01 Ovo)  | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2850,
+    "price": 2990,
     "unit": "",
     "image": null,
     "active": true,
@@ -4671,7 +4671,7 @@
     "code": "1001",
     "name": "Bauru",
     "description": "(Carne artesanal 100g, Queijo coalho 70g e 01 Ovo)  | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2690,
+    "price": 2890,
     "unit": "",
     "image": null,
     "active": true,
@@ -4715,7 +4715,7 @@
     "code": "1004",
     "name": "Cheese bife",
     "description": "(Bife ao molho 90g e queijo coalho 70g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2550,
+    "price": 2750,
     "unit": "",
     "image": null,
     "active": true,
@@ -4759,7 +4759,7 @@
     "code": "1002",
     "name": "Cheese bacon",
     "description": "(Bacon 60g e Queijo Coalho 70g ) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2750,
+    "price": 2990,
     "unit": "",
     "image": null,
     "active": true,
@@ -4847,7 +4847,7 @@
     "code": "1003",
     "name": "Cheese burger",
     "description": "(Carne Artesanal 100g e Queijo Coalho 70g ) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2350,
+    "price": 2590,
     "unit": "",
     "image": null,
     "active": true,
@@ -4891,7 +4891,7 @@
     "code": "1022",
     "name": "Cheese filé suíno",
     "description": "(Filé Suíno 100g e Queijo Coalho 70g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2490,
+    "price": 2590,
     "unit": "",
     "image": null,
     "active": true,
@@ -4935,7 +4935,7 @@
     "code": "1009",
     "name": "Sanduíche de bife",
     "description": "(Bife ao molho 100g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1890,
+    "price": 2050,
     "unit": "",
     "image": null,
     "active": true,
@@ -5023,7 +5023,7 @@
     "code": "1018",
     "name": "Sanduíche de filé suíno",
     "description": "(Filé Suíno 100g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1600,
+    "price": 1750,
     "unit": "",
     "image": null,
     "active": true,
@@ -5067,7 +5067,7 @@
     "code": "1028",
     "name": "Cheese Carne moída",
     "description": "(Carne moída ao molho 100g e Queijo Coalho 70g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2550,
+    "price": 2750,
     "unit": "",
     "image": null,
     "active": true,
@@ -5111,7 +5111,7 @@
     "code": "1025",
     "name": "Sanduíche de Carne de Sol",
     "description": "(Carne de Sol desfiada 50g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1950,
+    "price": 2100,
     "unit": "",
     "image": null,
     "active": true,
@@ -5155,7 +5155,7 @@
     "code": "1030",
     "name": "Combo",
     "description": "(01 Hambúrguer, 250g Batata Frita e 10 unidades de Mini Coxinhas de frango)  | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 3250,
+    "price": 3550,
     "unit": "",
     "image": null,
     "active": true,
@@ -5199,7 +5199,7 @@
     "code": "1029",
     "name": "Cheese Carne De Sol",
     "description": "(Carne de Sol Desfiada 50g e Queijo Coalho 70g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2390,
+    "price": 2590,
     "unit": "",
     "image": null,
     "active": true,
@@ -5258,7 +5258,7 @@
     "code": "1024",
     "name": "Sanduíche de Carne Moída",
     "description": "(Carne Moída ao Molho 100g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1890,
+    "price": 2050,
     "unit": "",
     "image": null,
     "active": true,
@@ -5302,7 +5302,7 @@
     "code": "1021",
     "name": "Cheese Pernil de Carneiro",
     "description": "(90g de pernil e Queijo Coalho 70g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 2250,
+    "price": 2450,
     "unit": "",
     "image": null,
     "active": true,
@@ -5346,7 +5346,7 @@
     "code": "1020",
     "name": "Sanduíche de ovo e bacon",
     "description": "(01 Ovo e Bacon 60g) | Todos os sanduíches acompanham Alface e Tomate.",
-    "price": 1250,
+    "price": 1300,
     "unit": "",
     "image": null,
     "active": true,
@@ -5810,7 +5810,7 @@
     "code": "1863",
     "name": "Cajuína",
     "description": "",
-    "price": 750,
+    "price": 850,
     "unit": "480ml",
     "image": null,
     "active": true,
@@ -5825,7 +5825,7 @@
     "code": "1890",
     "name": "Tampico",
     "description": "",
-    "price": 550,
+    "price": 600,
     "unit": "330ml",
     "image": null,
     "active": true,
@@ -5840,7 +5840,7 @@
     "code": "1931",
     "name": "Cajuína",
     "description": "",
-    "price": 1850,
+    "price": 2090,
     "unit": "1lt",
     "image": null,
     "active": true,
@@ -5894,7 +5894,7 @@
     "code": "1896",
     "name": "Del Valle",
     "description": "",
-    "price": 850,
+    "price": 950,
     "unit": "",
     "image": null,
     "active": true,
@@ -5924,7 +5924,7 @@
     "code": "1878",
     "name": "Nescau de",
     "description": "",
-    "price": 1250,
+    "price": 1400,
     "unit": "280ml",
     "image": null,
     "active": true,
@@ -5954,7 +5954,7 @@
     "code": "1877",
     "name": "Nescau prontinho",
     "description": "",
-    "price": 550,
+    "price": 600,
     "unit": "200ml",
     "image": null,
     "active": true,
@@ -5969,7 +5969,7 @@
     "code": "1879",
     "name": "Neston",
     "description": "",
-    "price": 1250,
+    "price": 1400,
     "unit": "280ml",
     "image": null,
     "active": true,
@@ -6059,7 +6059,7 @@
     "code": "1475",
     "name": "Gatorade",
     "description": "",
-    "price": 1300,
+    "price": 1450,
     "unit": "500ml",
     "image": null,
     "active": true,
@@ -6074,7 +6074,7 @@
     "code": "1708",
     "name": "Monster Zero",
     "description": "",
-    "price": 2180,
+    "price": 2390,
     "unit": "473ml",
     "image": null,
     "active": true,
@@ -6089,7 +6089,7 @@
     "code": "1703",
     "name": "Red Bull",
     "description": "",
-    "price": 1700,
+    "price": 1890,
     "unit": "250 ml",
     "image": null,
     "active": true,
@@ -6104,7 +6104,7 @@
     "code": "1424",
     "name": "Red Bull zero",
     "description": "",
-    "price": 1780,
+    "price": 1950,
     "unit": "",
     "image": null,
     "active": true,
@@ -6119,7 +6119,7 @@
     "code": "1704",
     "name": "Monster",
     "description": "",
-    "price": 2100,
+    "price": 2300,
     "unit": "473ml",
     "image": null,
     "active": true,
@@ -6513,7 +6513,7 @@
     "code": "1091",
     "name": "Bolinhos de bacalhau",
     "description": "Iguaria da cozinha portuguesa com toque especial da casa, douradas e crocantes, preparadas com bacalhau desfiado e ervas frescas",
-    "price": 2900,
+    "price": 4290,
     "unit": "(6 unidades)",
     "image": null,
     "active": true,
@@ -6528,7 +6528,7 @@
     "code": "1088",
     "name": "Mini kibes",
     "description": "Tradicionais kibes artesanais recheados com carne moída especial. Sequinhos, dourados e crocantes. Uma viagem sensorial ao Oriente Médio em cada mordida!",
-    "price": 2490,
+    "price": 2750,
     "unit": "(6 unidades)",
     "image": null,
     "active": true,
@@ -6543,7 +6543,7 @@
     "code": "1016",
     "name": "Pão de alho",
     "description": "(1 unidade)",
-    "price": 750,
+    "price": 800,
     "unit": "",
     "image": null,
     "active": true,
@@ -6558,7 +6558,7 @@
     "code": "1017",
     "name": "Torrada com patê de alho",
     "description": "",
-    "price": 850,
+    "price": 950,
     "unit": "",
     "image": null,
     "active": true,
@@ -6588,7 +6588,7 @@
     "code": "572",
     "name": "Coxa ou sobrecoxa de frango",
     "description": "",
-    "price": 1050,
+    "price": 1180,
     "unit": "",
     "image": null,
     "active": true,
@@ -6603,7 +6603,7 @@
     "code": "1089",
     "name": "Mini pastel de carne",
     "description": "Crocantes pastéis artesanais recheados com carne bovina temperada na medida certa. Uma explosão de sabor em cada mordida! O favorito dos nossos clientes",
-    "price": 1590,
+    "price": 1650,
     "unit": "(6 unidades)",
     "image": null,
     "active": true,
@@ -6633,7 +6633,7 @@
     "code": "1089",
     "name": "Mini pastel misto",
     "description": "Massa artesanal crocante e misto de queijo coalho e presunto",
-    "price": 1590,
+    "price": 1650,
     "unit": "(6 unidades)",
     "image": null,
     "active": true,
@@ -6648,7 +6648,7 @@
     "code": "616",
     "name": "Linguiça mista",
     "description": "Acompanhamentos: Vinagrete e farofa",
-    "price": 1650,
+    "price": 1850,
     "unit": "(2 unidades)",
     "image": null,
     "active": true,
@@ -6663,7 +6663,7 @@
     "code": "567",
     "name": "Linguiça mista",
     "description": "Acompanhamentos: Vinagrete e farofa",
-    "price": 850,
+    "price": 950,
     "unit": "",
     "image": null,
     "active": true,
@@ -6678,7 +6678,7 @@
     "code": "055",
     "name": "Carne de sol na manteiga da terra",
     "description": "Carne do sol fatiada e finalizada na manteiga de garrafa artesanal. Acompanha arroz de leite ou baião de dois a moda (com queijo de coalho e creme de nata), paçoca ou farofa de cuscuz e macaxeira a moda da casa",
-    "price": 13090,
+    "price": 13990,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -6730,7 +6730,7 @@
     "code": "057",
     "name": "Carne de sol sertaneja na brasa à moda",
     "description": "Carne de sol na manteiga de garrafa intercalada com queijo do sertão, banana a milanesa. Acompanha arroz de leite ou baião à moda (com queijo de coalho e creme de nata), macaxeira à moda da casa, farofa de cuscuz e vinagrete fresco",
-    "price": 12050,
+    "price": 12990,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -6764,7 +6764,7 @@
     "code": "522",
     "name": "Escondidinho de carne de sol",
     "description": "Camadas generosas de purê de macaxeira intercaladas com carne de sol desfiada e temperada, gratinada no forno até formar casquinha dourada. Acompanha arroz ou baião de dois e salada verde",
-    "price": 10990,
+    "price": 11990,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -6798,7 +6798,7 @@
     "code": "053",
     "name": "Bife acebolado",
     "description": "Bife bovino ao molho, coberto com cebolas refogadas na manteiga. Acompanha arroz, feijão, farofa de cuscuz, batata frita crocante e vinagrete",
-    "price": 9350,
+    "price": 9990,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -6813,7 +6813,7 @@
     "code": "052",
     "name": "Bife a cavalo",
     "description": "Bife bovino ao molho com ovos fritos por cima. Acompanha arroz, feijão, farofa de cuscuz, batata frita e salada verde",
-    "price": 9650,
+    "price": 10290,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -6828,7 +6828,7 @@
     "code": "261",
     "name": "Peixada sertaneja (tilápia)",
     "description": "Peixe fresco em postas cozido ao molho de leite de coco com tomates, pimentões e coentro. Acompanha arroz branco, feijão, pirão de peixe cremoso, ovos e legumes cozidos",
-    "price": 11390,
+    "price": 12750,
     "unit": "900g",
     "image": null,
     "active": true,
@@ -6843,7 +6843,7 @@
     "code": "354",
     "name": "Guisado de carneiro completo",
     "description": "Carneiro cozido lentamente com batatas, cenouras, pimentão e temperos regionais até ficar macio. Molho encorpado e aromático. Acompanha arroz branco, feijão ou baião de dois, pirão cremoso ou farofa de cuscuz",
-    "price": 9150,
+    "price": 10250,
     "unit": "700g",
     "image": null,
     "active": true,
@@ -6895,7 +6895,7 @@
     "code": "351",
     "name": "Buchada de carneiro",
     "description": "Especialidade rara da culinária sertaneja. Vísceras de carneiro temperadas com coentro fresco e pimenta‐do‐reino, cozidas na pressão até ficarem macias. Servida com arroz branco ou baião de dois, pirão ou farofa de cuscuz",
-    "price": 9890,
+    "price": 11050,
     "unit": "500g",
     "image": null,
     "active": true,
@@ -6947,7 +6947,7 @@
     "code": "051",
     "name": "Bife ao molho especial de casa",
     "description": "Bife bovino de coxão mole. Acompanha arroz ou baião de dois, batata frita e salada verde",
-    "price": 8950,
+    "price": 9550,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -6981,7 +6981,7 @@
     "code": "529",
     "name": "Costelinha suína ao forno, regada com mel de engenho",
     "description": "Costela suína assada lentamente ao forno e regada com mel de engenho, criando uma caramelização brilhante. Acompanha arroz ou baião de dois, batata frita e vinagrete",
-    "price": 8750,
+    "price": 9800,
     "unit": "600g",
     "image": null,
     "active": true,
@@ -7083,7 +7083,7 @@
     "code": "262",
     "name": "Tilápia na brasa",
     "description": "Tilápia inteira escalada, grelhada na brasa de carvão, temperada com sal grosso e ervas. Acompanha arroz e feijão ou baião de dois, batata frita, vinagrete. Porção generosa para compartilhar",
-    "price": 10890,
+    "price": 11990,
     "unit": "900g",
     "image": null,
     "active": true,
@@ -7117,7 +7117,7 @@
     "code": "263",
     "name": "Tilápia Frita",
     "description": "Acompanha arroz e feijão ou baião de dois, macaxeira à moda ou batata frita, farofa e vinagrete",
-    "price": 10690,
+    "price": 11790,
     "unit": "900g",
     "image": null,
     "active": true,
@@ -7169,7 +7169,7 @@
     "code": "063",
     "name": "Panelada",
     "description": "Prato tradicional da culinária nordestina, feito com miúdos de boi, bucho, vísceras, cozidos em molho saboroso com tempero da região. Acompanha arroz e feijão ou baião de dois, farofa de cuscuz e vinagrete",
-    "price": 7550,
+    "price": 8450,
     "unit": "500g",
     "image": null,
     "active": true,
@@ -7203,7 +7203,7 @@
     "code": "058",
     "name": "Filé à parmegiana completo",
     "description": "Filé mignon empanado artesanalmente, talharim coberto com nosso exclusivo molho de tomate ao manjericão fresco, presunto e queijo, gratinado até dourar perfeitamente. (arroz branco ou à grega, purê de batata ou batata frita e salada verde) Serve até 3 pessoas",
-    "price": 14490,
+    "price": 14990,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -7255,7 +7255,7 @@
     "code": "509",
     "name": "Espeto misto completo",
     "description": "Explosão de sabores na brasa! Combinação irresistível de carnes: maminha, filé suíno macio, coxa e sobrecoxa de frango e linguiça mista. Tudo preparado na brasa para preservar os sucos naturais. Uma festa completa de 750g de pura qualidade. (arroz branco e feijão ou baião de dois, macarrão ou farofa, salada verde e batata frita)",
-    "price": 11590,
+    "price": 11990,
     "unit": "750g",
     "image": null,
     "active": true,
@@ -7307,7 +7307,7 @@
     "code": "520",
     "name": "Picanha importada",
     "description": "Corte premium importado com marmoreio excepcional, garantindo maciez incomparável e sabor intenso. Grelhada na brasa ao ponto perfeito, preservando toda suculência. A capa de gordura derrete lentamente. Experiência gastronômica premium. (arroz branco e feijão ou baião de dois, macarrão ou farofa, salada verde e batata frita)",
-    "price": 16900,
+    "price": 17990,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -7359,7 +7359,7 @@
     "code": "623",
     "name": "Carne bovina assada",
     "description": "Carne bovina selecionada, grelhada na brasa com nosso blend secreto de temperos, mantendo todo o suco e maciez natural da carne. Selada perfeitamente por fora, suculenta por dentro",
-    "price": 4900,
+    "price": 5250,
     "unit": "180g",
     "image": null,
     "active": true,
@@ -7393,7 +7393,7 @@
     "code": "515",
     "name": "Filé de frango a medalhão",
     "description": "Medalhões de filé de peito de frango grelhados e temperados com ervas aromáticas frescas. Opção leve e saborosa, ideal para quem busca refeição equilibrada sem abrir mão do sabor",
-    "price": 4690,
+    "price": 4990,
     "unit": "180g",
     "image": null,
     "active": true,
@@ -7427,7 +7427,7 @@
     "code": "662",
     "name": "Baby beef ao ouro negro",
     "description": "Baby beef premium grelhado e coberto com nosso exclusivo molho ouro negro - receita da casa que combina sabores defumados e aromáticos. Uma especialidade única do Cacique",
-    "price": 5250,
+    "price": 5590,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -7461,7 +7461,7 @@
     "code": "507",
     "name": "Misto de carnes",
     "description": "(Carne bovina cozida 60g, coxa de frango 150g e uma linguiça) uma combinação equilibrada de carnes grelhadas no espeto, sabores que se complementam",
-    "price": 4690,
+    "price": 4990,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -7495,7 +7495,7 @@
     "code": "501",
     "name": "Bife bovino ao molho ou na chapa",
     "description": "Bife grelhado na chapa quente ou banhado no nosso molho especial caseiro",
-    "price": 4350,
+    "price": 4590,
     "unit": "150g",
     "image": null,
     "active": true,
@@ -7547,7 +7547,7 @@
     "code": "534",
     "name": "Costela suína crocante",
     "description": "Costela suína assada lentamente até ficar extremamente macia por dentro, depois frita e empanada, garantindo uma crosta dourada e irresistivelmente crocante por fora",
-    "price": 4500,
+    "price": 4750,
     "unit": "250g",
     "image": null,
     "active": true,
@@ -7581,7 +7581,7 @@
     "code": "504",
     "name": "Cozido de carneiro (acompanha pirão)",
     "description": "Carneiro cozido lentamente na receita tradicional até ficar extremamente macio. Acompanhado com pirão de farinha de mandioca",
-    "price": 4600,
+    "price": 4990,
     "unit": "280g",
     "image": null,
     "active": true,
@@ -7615,7 +7615,7 @@
     "code": "625",
     "name": "Medalhão bovino",
     "description": "Medalhões bovino grelhados e temperados com ervas aromáticas frescas. Opção leve e saborosa, ideal para quem busca refeição equilibrada sem abrir mão do sabor",
-    "price": 4750,
+    "price": 5290,
     "unit": "180g",
     "image": null,
     "active": true,
@@ -7649,7 +7649,7 @@
     "code": "502",
     "name": "Bife bovino acebolado",
     "description": "Bife suculento grelhado e coberto com cebolas refogadas no ponto ideal",
-    "price": 4550,
+    "price": 4890,
     "unit": "150g",
     "image": null,
     "active": true,
@@ -7683,7 +7683,7 @@
     "code": "653",
     "name": "Filé de peito de frango",
     "description": "(frango empanado) Acompanha purê de batata",
-    "price": 4250,
+    "price": 4590,
     "unit": "150g",
     "image": null,
     "active": true,
@@ -7717,7 +7717,7 @@
     "code": "505",
     "name": "Frango ao molho",
     "description": "Frango suculento coberto com molho especial da casa, finalizado com toque de ervas",
-    "price": 4050,
+    "price": 4250,
     "unit": "220g",
     "image": null,
     "active": true,
@@ -7751,7 +7751,7 @@
     "code": "663",
     "name": "Filé de frango com legumes",
     "description": "Acompanha arroz com brócolis",
-    "price": 4250,
+    "price": 4590,
     "unit": "150g",
     "image": null,
     "active": true,
@@ -7785,7 +7785,7 @@
     "code": "506",
     "name": "Frango assado na brasa",
     "description": "Frango temperado com blend de especiarias e assado lentamente na brasa até dourar perfeitamente",
-    "price": 4050,
+    "price": 4250,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -7819,7 +7819,7 @@
     "code": "657",
     "name": "Steak de peixe",
     "description": "Com banana à milanesa",
-    "price": 4350,
+    "price": 4550,
     "unit": "150g",
     "image": null,
     "active": true,
@@ -7853,7 +7853,7 @@
     "code": "061",
     "name": "Filé a medalhão",
     "description": "Medalhões de filé mignon selados ao molho especial do chefe, preparado com ingredientes premium cuidadosamente selecionados. Textura que derrete na boca combinada com sabor sofisticado. (servido com arroz com brócolis ou à grega, purê de batata ou batata frita e salada verde)",
-    "price": 12990,
+    "price": 14550,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -7905,7 +7905,7 @@
     "code": "259",
     "name": "Filé de salmão na chapa ao molho de alcaparras",
     "description": "Generoso filé de salmão fresco grelhado ao ponto, coberto com nosso exclusivo molho de alcaparras e ervas finas. O salmão preserva sua textura delicada e sabor marcante, enquanto as alcaparras adicionam toque cítrico único. Prato premium para paladares exigentes. (servido com arroz com brócolis ou à grega, purê de batata ou salada verde)",
-    "price": 15350,
+    "price": 16890,
     "unit": "370g",
     "image": null,
     "active": true,
@@ -7957,7 +7957,7 @@
     "code": "059",
     "name": "Filé ao molho madeira",
     "description": "Filé mignon premium ao clássico molho madeira com champignon fresco salteado. A combinação perfeita entre a maciez do filé e a profundidade aromática do molho madeira autêntico da casa. Um clássico da alta gastronomia em sua mesa. (servido com arroz com brócolis ou à grega, purê de batata ou batata frita e salada verde)",
-    "price": 12790,
+    "price": 14000,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8009,7 +8009,7 @@
     "code": "523",
     "name": "Filé ao molho ouro negro",
     "description": "Filé mignon ao nosso exclusivo molho ouro negro - receita do Cacique que harmoniza sabores defumados, toques aromáticos e especiarias selecionadas. (servido com arroz com brócolis ou à grega, purê de abóbora e salada verde)",
-    "price": 12790,
+    "price": 14000,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8095,7 +8095,7 @@
     "code": "253",
     "name": "Filé de peixe à delícia",
     "description": "Filé passado na farinha panko, com bananas ao toque de especiarias da casa envolto em molho branco, cobertura de queijo, gratinado. (servido com arroz branco, purê de batata ou salada verde)",
-    "price": 10500,
+    "price": 11750,
     "unit": "370g",
     "image": null,
     "active": true,
@@ -8129,7 +8129,7 @@
     "code": "153",
     "name": "Filé de frango à parmegiana",
     "description": "Filé de frango empanado artesanalmente, talharim coberto com nosso exclusivo molho de tomate ao manjericão fresco com presunto e queijo gratinado até dourar perfeitamente. (servido com arroz branco ou à grega, purê de batata e salada verde)",
-    "price": 9750,
+    "price": 10950,
     "unit": "370g",
     "image": null,
     "active": true,
@@ -8163,7 +8163,7 @@
     "code": "252",
     "name": "Filé de peixe na chapa",
     "description": "Filé de peixe fresco grelhado na chapa ao molho de maracujá. (servido com arroz com brócolis, purê de batata ou salada verde)",
-    "price": 8950,
+    "price": 9950,
     "unit": "370g",
     "image": null,
     "active": true,
@@ -8197,7 +8197,7 @@
     "code": "622",
     "name": "Talharim à carbonara",
     "description": "Talharim recheado com bacon, queijo, creme de leite, gemas de ovos e queijo gratinado ao forno",
-    "price": 6550,
+    "price": 7190,
     "unit": "750g",
     "image": null,
     "active": true,
@@ -8212,7 +8212,7 @@
     "code": "060",
     "name": "Filé bovino",
     "description": "O corte mais nobre e macio do boi. Filé mignon premium grelhado na brasa para realçar sua textura e sabor suave inigualável",
-    "price": 11950,
+    "price": 12590,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8266,7 +8266,7 @@
     "code": "064",
     "name": "Picanha bovina nacional",
     "description": "Picanha nacional cuidadosamente selecionada, com capa de gordura ideal que garante suculência incomparável. Grelhada na brasa ao ponto ou bem passada",
-    "price": 11650,
+    "price": 13100,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8320,7 +8320,7 @@
     "code": "361",
     "name": "Maminha bovina importada",
     "description": "Maminha importada premium com marmoreio excepcional. A gordura entremeada derrete durante o preparo, deixando a carne extraordinariamente macia e saborosa. Qualidade internacional",
-    "price": 11550,
+    "price": 12950,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8374,7 +8374,7 @@
     "code": "521",
     "name": "Maminha bovina nacional",
     "description": "Maminha nacional macia e saborosa, um dos cortes preferidos pelos brasileiros. Grelhada na brasa para manter os sucos naturais e intensificar o sabor característico",
-    "price": 10250,
+    "price": 11250,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8428,7 +8428,7 @@
     "code": "056",
     "name": "Contrafilé bovino na brasa",
     "description": "Contrafilé suculento, sabor intenso e textura perfeita",
-    "price": 9990,
+    "price": 10990,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8482,7 +8482,7 @@
     "code": "399",
     "name": "Picanha suína",
     "description": "Picanha suína de qualidade superior, macia e saborosa, uma alternativa deliciosa às carnes bovinas",
-    "price": 9250,
+    "price": 9990,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8536,7 +8536,7 @@
     "code": "107",
     "name": "Costelinha suína na brasa",
     "description": "Costelinha de suíno temperada com especiarias especiais e assada na brasa até ficar dourada e macia",
-    "price": 8750,
+    "price": 9490,
     "unit": "600g",
     "image": null,
     "active": true,
@@ -8590,7 +8590,7 @@
     "code": "151",
     "name": "Espeto frango",
     "description": "Coxa e sobrecoxa de frango temperadas com ervas da casa e grelhadas no espeto, mantendo toda suculência natural",
-    "price": 8590,
+    "price": 8990,
     "unit": "750g",
     "image": null,
     "active": true,
@@ -8644,7 +8644,7 @@
     "code": "451",
     "name": "Filé suíno",
     "description": "Filé suíno macio e suculento, grelhado na brasa. Opção leve e saborosa para quem aprecia carne suína",
-    "price": 8490,
+    "price": 9190,
     "unit": "400g",
     "image": null,
     "active": true,
@@ -8698,7 +8698,7 @@
     "code": "152",
     "name": "Filé de frango na grelha ou na chapa",
     "description": "(arroz branco ou arroz com brócolis e legumes salteados.) ",
-    "price": 7350,
+    "price": 7990,
     "unit": "370g",
     "image": null,
     "active": true,
@@ -8750,7 +8750,7 @@
     "code": "013",
     "name": "Bife bovino ao molho",
     "description": "Generoso bife coberto com nosso molho especial da casa, equilibrando perfeitamente temperos e aromas. Favorito dos clientes!",
-    "price": 5290,
+    "price": 5800,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -8765,7 +8765,7 @@
     "code": "012",
     "name": "Bife bovino acebolado",
     "description": "Bife suculento apurado em molho especial e generosamente coberto com cebolas refogadas até dourar",
-    "price": 5450,
+    "price": 6000,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -8780,7 +8780,7 @@
     "code": "661",
     "name": "Bife ancho argentino",
     "description": "Corte argentino nobre de sabor intenso, suculento e incrivelmente macio. Traz a tradição das parrillas argentinas para sua mesa",
-    "price": 4550,
+    "price": 5050,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -8795,7 +8795,7 @@
     "code": "583",
     "name": "Picanha importada",
     "description": "Porção individual de picanha importada com marmoreio excepcional. Qualidade premium em tamanho ideal para uma pessoa",
-    "price": 4950,
+    "price": 5990,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -8810,7 +8810,7 @@
     "code": "660",
     "name": "Baby beef",
     "description": "Baby beef macio e suculento, corte nobre que garante textura diferenciada e sabor suave",
-    "price": 4490,
+    "price": 5050,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -8825,7 +8825,7 @@
     "code": "584",
     "name": "Maminha bovina importada",
     "description": "Maminha importada extra macia em porção individual. Qualidade internacional acessível",
-    "price": 3850,
+    "price": 4550,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -8840,7 +8840,7 @@
     "code": "518",
     "name": "Picanha nacional",
     "description": "Picanha nacional de primeira qualidade em porção individual. Sabor tradicional brasileiro",
-    "price": 4550,
+    "price": 4990,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -8855,7 +8855,7 @@
     "code": "519",
     "name": "Maminha bovina nacional",
     "description": "Maminha nacional macia e saborosa, escolha popular e acessível para o dia a dia",
-    "price": 3550,
+    "price": 3990,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -8870,7 +8870,7 @@
     "code": "400",
     "name": "Picanha suína",
     "description": "Picanha suína de qualidade, macia e saborosa. Excelente alternativa às carnes bovinas",
-    "price": 2890,
+    "price": 3050,
     "unit": "200g",
     "image": null,
     "active": true,
@@ -8885,7 +8885,7 @@
     "code": "565",
     "name": "Feijão verde à moda",
     "description": "Queijo coalho, creme de leite, cheiro verde",
-    "price": 3990,
+    "price": 4290,
     "unit": "700g",
     "image": null,
     "active": true,
@@ -8915,7 +8915,7 @@
     "code": "555",
     "name": "Baião de dois à moda",
     "description": "Feijão verde e arroz (requeijão, queijo coalho, creme de nata e cheiro verde)",
-    "price": 3990,
+    "price": 4290,
     "unit": "700g",
     "image": null,
     "active": true,
@@ -8930,7 +8930,7 @@
     "code": "531",
     "name": "Arroz de leite",
     "description": "Leite, requeijão e creme de leite",
-    "price": 1850,
+    "price": 2050,
     "unit": "300g",
     "image": null,
     "active": true,
@@ -8945,7 +8945,7 @@
     "code": "570",
     "name": "Macaxeira frita",
     "description": "Receita especial da casa",
-    "price": 2450,
+    "price": 2750,
     "unit": "500g",
     "image": null,
     "active": true,
@@ -8975,7 +8975,7 @@
     "code": "557",
     "name": "Batata frita",
     "description": "",
-    "price": 2450,
+    "price": 2750,
     "unit": "450g",
     "image": null,
     "active": true,
@@ -9005,7 +9005,7 @@
     "code": "542",
     "name": "Cubos de batata doce",
     "description": "",
-    "price": 2450,
+    "price": 2550,
     "unit": "500g",
     "image": null,
     "active": true,
@@ -9035,7 +9035,7 @@
     "code": "566",
     "name": "Feijão verde tradicional",
     "description": "Temperado com ervas frescas",
-    "price": 2450,
+    "price": 2650,
     "unit": "700g",
     "image": null,
     "active": true,
@@ -9050,7 +9050,7 @@
     "code": "569",
     "name": "Manteiga da terra",
     "description": "",
-    "price": 450,
+    "price": 500,
     "unit": "35g",
     "image": null,
     "active": true,
@@ -9710,7 +9710,7 @@
     "code": "1863",
     "name": "Cajuína",
     "description": "",
-    "price": 750,
+    "price": 850,
     "unit": "480ml",
     "image": null,
     "active": true,
@@ -9725,7 +9725,7 @@
     "code": "1890",
     "name": "Tampico",
     "description": "",
-    "price": 550,
+    "price": 600,
     "unit": "330ml",
     "image": null,
     "active": true,
@@ -9740,7 +9740,7 @@
     "code": "1931",
     "name": "Cajuína",
     "description": "",
-    "price": 1850,
+    "price": 2090,
     "unit": "1lt",
     "image": null,
     "active": true,
@@ -9794,7 +9794,7 @@
     "code": "1896",
     "name": "Del Valle",
     "description": "",
-    "price": 850,
+    "price": 950,
     "unit": "",
     "image": null,
     "active": true,
@@ -9824,7 +9824,7 @@
     "code": "1878",
     "name": "Nescau de",
     "description": "",
-    "price": 1250,
+    "price": 1400,
     "unit": "280ml",
     "image": null,
     "active": true,
@@ -9854,7 +9854,7 @@
     "code": "1877",
     "name": "Nescau prontinho",
     "description": "",
-    "price": 550,
+    "price": 600,
     "unit": "200ml",
     "image": null,
     "active": true,
@@ -9869,7 +9869,7 @@
     "code": "1879",
     "name": "Neston",
     "description": "",
-    "price": 1250,
+    "price": 1400,
     "unit": "280ml",
     "image": null,
     "active": true,
@@ -9959,7 +9959,7 @@
     "code": "1475",
     "name": "Gatorade",
     "description": "",
-    "price": 1300,
+    "price": 1450,
     "unit": "500ml",
     "image": null,
     "active": true,
@@ -9974,7 +9974,7 @@
     "code": "1708",
     "name": "Monster Zero",
     "description": "",
-    "price": 2180,
+    "price": 2390,
     "unit": "473ml",
     "image": null,
     "active": true,
@@ -9989,7 +9989,7 @@
     "code": "1703",
     "name": "Red Bull",
     "description": "",
-    "price": 1700,
+    "price": 1890,
     "unit": "250 ml",
     "image": null,
     "active": true,
@@ -10004,7 +10004,7 @@
     "code": "1424",
     "name": "Red Bull zero",
     "description": "",
-    "price": 1780,
+    "price": 1950,
     "unit": "",
     "image": null,
     "active": true,
@@ -10019,7 +10019,7 @@
     "code": "1704",
     "name": "Monster",
     "description": "",
-    "price": 2100,
+    "price": 2300,
     "unit": "473ml",
     "image": null,
     "active": true,
@@ -10413,7 +10413,7 @@
     "code": "579",
     "name": "Salada Verde",
     "description": "alface, repolho, milho verde, passas, pimentão, tomate, cebola, vinagre e fio de azeite",
-    "price": 1850,
+    "price": 1900,
     "unit": "Meia",
     "image": null,
     "active": true,
@@ -10443,7 +10443,7 @@
     "code": "609",
     "name": "Salada Sertaneja",
     "description": "carne de sol, cubos de queijo do sertão assado, ovos, alface, melão em cubos, tomates, pimentão e cebola",
-    "price": 4150,
+    "price": 4450,
     "unit": "",
     "image": null,
     "active": true,
@@ -10458,7 +10458,7 @@
     "code": "665",
     "name": "Salada tropical",
     "description": "folhas frescas de alface americano, alface crespo, rúcula, azeitona preta, cubos de cenoura, fruta da estação e tiras de apresuntados em molho especial da casa",
-    "price": 2250,
+    "price": 2450,
     "unit": "Meia",
     "image": null,
     "active": true,
@@ -10473,7 +10473,7 @@
     "code": "667",
     "name": "Salada tropical",
     "description": "folhas frescas de alface americano, alface crespo, rúcula, azeitona preta, cubos de cenoura, fruta da estação e tiras de apresuntados em molho especial da casa",
-    "price": 3950,
+    "price": 4150,
     "unit": "Inteira",
     "image": null,
     "active": true,
@@ -10503,7 +10503,7 @@
     "code": "556",
     "name": "Salada de Batatas com maionese e cenoura",
     "description": "",
-    "price": 1700,
+    "price": 1800,
     "unit": "",
     "image": null,
     "active": true,
@@ -10518,7 +10518,7 @@
     "code": null,
     "name": "Sucos - Copo 300ml - uma fruta",
     "description": "",
-    "price": 1150,
+    "price": 1250,
     "unit": "Copo 300ml",
     "image": null,
     "active": true,
@@ -10632,7 +10632,7 @@
     "code": null,
     "name": "Sucos - Copo 300ml - duas frutas",
     "description": "",
-    "price": 1280,
+    "price": 1390,
     "unit": "Copo 300ml",
     "image": null,
     "active": true,
@@ -10746,7 +10746,7 @@
     "code": null,
     "name": "Sucos - Jarra 750ml - uma fruta",
     "description": "",
-    "price": 2380,
+    "price": 2590,
     "unit": "Jarra 750ml",
     "image": null,
     "active": true,
@@ -10860,7 +10860,7 @@
     "code": null,
     "name": "Sucos - Jarra 750ml - duas frutas",
     "description": "",
-    "price": 2550,
+    "price": 2790,
     "unit": "Jarra 750ml",
     "image": null,
     "active": true,
@@ -10974,7 +10974,7 @@
     "code": null,
     "name": "Vitaminas - Copo 300ml - uma fruta",
     "description": "",
-    "price": 1280,
+    "price": 1390,
     "unit": "Copo 300ml",
     "image": null,
     "active": true,
@@ -11088,7 +11088,7 @@
     "code": null,
     "name": "Vitaminas - Copo 300ml - duas frutas",
     "description": "",
-    "price": 1420,
+    "price": 1590,
     "unit": "Copo 300ml",
     "image": null,
     "active": true,
@@ -11202,7 +11202,7 @@
     "code": null,
     "name": "Vitaminas - Jarra 750ml - uma fruta",
     "description": "",
-    "price": 2750,
+    "price": 2990,
     "unit": "Jarra 750ml",
     "image": null,
     "active": true,
@@ -11316,7 +11316,7 @@
     "code": null,
     "name": "Vitaminas - Jarra 750ml - duas frutas",
     "description": "",
-    "price": 2900,
+    "price": 3190,
     "unit": "Jarra 750ml",
     "image": null,
     "active": true,
@@ -11430,7 +11430,7 @@
     "code": null,
     "name": "Refrigerante KS 290ml",
     "description": "",
-    "price": 790,
+    "price": 890,
     "unit": "KS 290ml",
     "image": null,
     "active": true,
@@ -11509,7 +11509,7 @@
     "code": null,
     "name": "Refrigerante 220ml lata",
     "description": "",
-    "price": 650,
+    "price": 750,
     "unit": "220ml lata",
     "image": null,
     "active": true,
@@ -11588,7 +11588,7 @@
     "code": null,
     "name": "Refrigerante 350ml lata",
     "description": "",
-    "price": 850,
+    "price": 950,
     "unit": "350ml lata",
     "image": null,
     "active": true,
@@ -11667,7 +11667,7 @@
     "code": null,
     "name": "Refrigerante 600ml pet",
     "description": "",
-    "price": 950,
+    "price": 1150,
     "unit": "600ml pet",
     "image": null,
     "active": true,
@@ -11746,7 +11746,7 @@
     "code": null,
     "name": "Refrigerante 250ml pet",
     "description": "",
-    "price": 650,
+    "price": 750,
     "unit": "250ml pet",
     "image": null,
     "active": true,
@@ -11825,7 +11825,7 @@
     "code": null,
     "name": "Refrigerante 510ml pet",
     "description": "",
-    "price": 850,
+    "price": 1000,
     "unit": "510ml pet",
     "image": null,
     "active": true,
@@ -11904,7 +11904,7 @@
     "code": null,
     "name": "Refrigerante 1lt pet",
     "description": "",
-    "price": 1550,
+    "price": 1750,
     "unit": "1lt pet",
     "image": null,
     "active": true,
@@ -11983,7 +11983,7 @@
     "code": null,
     "name": "Refrigerante 2lt pet",
     "description": "",
-    "price": 2200,
+    "price": 2450,
     "unit": "2lt pet",
     "image": null,
     "active": true,
@@ -12062,7 +12062,7 @@
     "code": null,
     "name": "Sucos - Copo 300ml - uma fruta",
     "description": "",
-    "price": 1150,
+    "price": 1250,
     "unit": "Copo 300ml",
     "image": null,
     "active": true,
@@ -12176,7 +12176,7 @@
     "code": null,
     "name": "Sucos - Copo 300ml - duas frutas",
     "description": "",
-    "price": 1280,
+    "price": 1390,
     "unit": "Copo 300ml",
     "image": null,
     "active": true,
@@ -12290,7 +12290,7 @@
     "code": null,
     "name": "Sucos - Jarra 750ml - uma fruta",
     "description": "",
-    "price": 2380,
+    "price": 2590,
     "unit": "Jarra 750ml",
     "image": null,
     "active": true,
@@ -12404,7 +12404,7 @@
     "code": null,
     "name": "Sucos - Jarra 750ml - duas frutas",
     "description": "",
-    "price": 2550,
+    "price": 2790,
     "unit": "Jarra 750ml",
     "image": null,
     "active": true,
@@ -12518,7 +12518,7 @@
     "code": null,
     "name": "Vitaminas - Copo 300ml - uma fruta",
     "description": "",
-    "price": 1280,
+    "price": 1390,
     "unit": "Copo 300ml",
     "image": null,
     "active": true,
@@ -12632,7 +12632,7 @@
     "code": null,
     "name": "Vitaminas - Copo 300ml - duas frutas",
     "description": "",
-    "price": 1420,
+    "price": 1590,
     "unit": "Copo 300ml",
     "image": null,
     "active": true,
@@ -12746,7 +12746,7 @@
     "code": null,
     "name": "Vitaminas - Jarra 750ml - uma fruta",
     "description": "",
-    "price": 2750,
+    "price": 2990,
     "unit": "Jarra 750ml",
     "image": null,
     "active": true,
@@ -12860,7 +12860,7 @@
     "code": null,
     "name": "Vitaminas - Jarra 750ml - duas frutas",
     "description": "",
-    "price": 2900,
+    "price": 3190,
     "unit": "Jarra 750ml",
     "image": null,
     "active": true,
@@ -12974,7 +12974,7 @@
     "code": null,
     "name": "Refrigerante KS 290ml",
     "description": "",
-    "price": 790,
+    "price": 890,
     "unit": "KS 290ml",
     "image": null,
     "active": true,
@@ -13053,7 +13053,7 @@
     "code": null,
     "name": "Refrigerante 220ml lata",
     "description": "",
-    "price": 650,
+    "price": 750,
     "unit": "220ml lata",
     "image": null,
     "active": true,
@@ -13132,7 +13132,7 @@
     "code": null,
     "name": "Refrigerante 350ml lata",
     "description": "",
-    "price": 850,
+    "price": 950,
     "unit": "350ml lata",
     "image": null,
     "active": true,
@@ -13211,7 +13211,7 @@
     "code": null,
     "name": "Refrigerante 600ml pet",
     "description": "",
-    "price": 950,
+    "price": 1150,
     "unit": "600ml pet",
     "image": null,
     "active": true,
@@ -13290,7 +13290,7 @@
     "code": null,
     "name": "Refrigerante 250ml pet",
     "description": "",
-    "price": 650,
+    "price": 750,
     "unit": "250ml pet",
     "image": null,
     "active": true,
@@ -13369,7 +13369,7 @@
     "code": null,
     "name": "Refrigerante 510ml pet",
     "description": "",
-    "price": 850,
+    "price": 1000,
     "unit": "510ml pet",
     "image": null,
     "active": true,
@@ -13448,7 +13448,7 @@
     "code": null,
     "name": "Refrigerante 1lt pet",
     "description": "",
-    "price": 1550,
+    "price": 1750,
     "unit": "1lt pet",
     "image": null,
     "active": true,
@@ -13527,7 +13527,7 @@
     "code": null,
     "name": "Refrigerante 2lt pet",
     "description": "",
-    "price": 2200,
+    "price": 2450,
     "unit": "2lt pet",
     "image": null,
     "active": true,

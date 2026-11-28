@@ -261,7 +261,7 @@ export function Storefront({
               <span className="intro-ornament">❧</span>
             </div>
           </div>
-          <AllergenLegend available={menu === "REFEICOES"} />
+          <AllergenLegend available />
           <div className="menu-toolbar">
             <label className="search">
               <Search size={19} />
