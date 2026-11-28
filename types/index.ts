@@ -8,6 +8,7 @@ export type OptionGroup = {
   values: OptionValue[];
 };
 export type Product = {
+  featured?: boolean;
   id: string;
   menu: Menu;
   category: string;

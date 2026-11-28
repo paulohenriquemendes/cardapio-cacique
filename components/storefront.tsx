@@ -1,8 +1,9 @@
 "use client";
 import Link from "next/link";
 import { ProductVisual } from "./product-visual";
-import { AllergenLegend, ProductAllergens } from "./allergens";
-import { useMemo, useState, useEffect } from "react";
+import { AllergenLegend, ProductAllergens, AllergenContext } from "./allergens";
+import { allergenNames } from "@/lib/menu-data";
+import { useMemo, useState, useEffect, useContext } from "react";
 import {
   ArrowRight,
   ArrowLeft,
@@ -74,6 +75,21 @@ export function Storefront({
   demoMode: boolean;
 }) {
   const { items, setItems, note, setNote } = useCart(table);
+  const allergens = useContext(AllergenContext);
+  const [maxPrice, setMaxPrice] = useState("");
+  const [sort, setSort] = useState("original");
+  const [excluded, setExcluded] = useState<string[]>([]);
+  const [reviewedOnly, setReviewedOnly] = useState(false);
+  const [compact, setCompact] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  function clearFilters() {
+    setQuery("");
+    setCategory("Todos");
+    setMaxPrice("");
+    setSort("original");
+    setExcluded([]);
+    setReviewedOnly(false);
+  }
   const [query, setQuery] = useState(""),
     [category, setCategory] = useState("Todos"),
     [detail, setDetail] = useState<{
@@ -111,15 +127,56 @@ export function Storefront({
   ].filter((c) => available.some((p) => p.category === c));
   const visible = useMemo(
     () =>
-      available.filter(
-        (p) =>
-          (category === "Todos" || p.category === category) &&
-          normalize(`${p.name} ${p.code || ""} ${p.category}`).includes(
-            normalize(query),
-          ),
-      ),
-    [available, query, category],
+      available
+        .filter(
+          (p) =>
+            (category === "Todos" || p.category === category) &&
+            (!maxPrice ||
+              p.price <= Number(maxPrice.replace(",", ".")) * 100) &&
+            (!reviewedOnly || allergens[p.id]?.reviewed) &&
+            !excluded.some((a) =>
+              [
+                ...(allergens[p.id]?.source || []),
+                ...(allergens[p.id]?.review || []),
+              ].includes(a),
+            ) &&
+            normalize(
+              `${p.name} ${p.code || ""} ${p.category} ${p.description}`,
+            ).includes(normalize(query)),
+        )
+        .sort((a, b) =>
+          sort === "low"
+            ? a.price - b.price
+            : sort === "high"
+              ? b.price - a.price
+              : sort === "name"
+                ? a.name.localeCompare(b.name, "pt-BR")
+                : a.sort_order - b.sort_order,
+        ),
+    [
+      available,
+      query,
+      category,
+      maxPrice,
+      sort,
+      excluded,
+      reviewedOnly,
+      allergens,
+    ],
   );
+  const invalidItems = items.some((item) => {
+    const p = products.find((p) => p.id === item.productId);
+    return (
+      !p?.active ||
+      item.options.some(
+        (id) => !p.options.some((g) => g.values.some((v) => v.id === id)),
+      ) ||
+      p.options.some((g) => {
+        const n = g.values.filter((v) => item.options.includes(v.id)).length;
+        return n < g.min || n > g.max;
+      })
+    );
+  });
   const getPrice = (i: CartItem) => {
     const p = products.find((p) => p.id === i.productId);
     return p
@@ -262,11 +319,48 @@ export function Storefront({
             </div>
           </div>
           <AllergenLegend available />
+          {!query &&
+            category === "Todos" &&
+            !maxPrice &&
+            !excluded.length &&
+            !reviewedOnly &&
+            available.some((p) => p.featured) && (
+              <section className="house-section" aria-label="Sugestões da casa">
+                <div className="section-title">
+                  <h2>Sugestões da casa</h2>
+                  <span>✦</span>
+                  <div />
+                </div>
+                <p className="muted">
+                  Sabores do Cacique para inspirar sua escolha.
+                </p>
+                <div className="house-grid">
+                  {available
+                    .filter((p) => p.featured)
+                    .map((p) => (
+                      <button
+                        className="house-card"
+                        key={p.id}
+                        onClick={() => setDetail({ product: p })}
+                        aria-label={`Conhecer sugestão: ${p.name}`}
+                      >
+                        <ProductVisual product={p} />
+                        <span>
+                          <small>{p.category}</small>
+                          <strong>{p.name}</strong>
+                          <span>{p.unit}</span>
+                          <b>{money(p.price)}</b>
+                        </span>
+                      </button>
+                    ))}
+                </div>
+              </section>
+            )}
           <div className="menu-toolbar">
             <label className="search">
               <Search size={19} />
               <input
-                placeholder="Busque por prato, código ou categoria"
+                placeholder="Prato, ingrediente ou código"
                 aria-label="Buscar produtos"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
@@ -278,9 +372,102 @@ export function Storefront({
               )}
             </label>
             <span className="menu-count">
-              {available.length} opções no cardápio
+              {visible.length} de {available.length} opções
             </span>
+            <button
+              className="secondary"
+              aria-expanded={filtersOpen}
+              onClick={() => setFiltersOpen(!filtersOpen)}
+            >
+              <SlidersHorizontal size={16} /> Filtros
+              {excluded.length || maxPrice || reviewedOnly ? " ativos" : ""}
+            </button>
+            <button
+              className="secondary"
+              aria-pressed={compact}
+              onClick={() => setCompact(!compact)}
+            >
+              {compact ? "Ver com fotos" : "Lista compacta"}
+            </button>
           </div>
+          {filtersOpen && (
+            <section className="search-filters" aria-label="Filtros da busca">
+              <div className="filter-fields">
+                <label className="field">
+                  Preço máximo (R$)
+                  <input
+                    inputMode="decimal"
+                    type="number"
+                    min="0"
+                    step="0.01"
+                    placeholder="Sem limite"
+                    value={maxPrice}
+                    onChange={(e) => setMaxPrice(e.target.value)}
+                  />
+                </label>
+                <label className="field">
+                  Ordenar dentro da categoria
+                  <select
+                    value={sort}
+                    onChange={(e) => setSort(e.target.value)}
+                  >
+                    <option value="original">Ordem do cardápio</option>
+                    <option value="low">Menor preço</option>
+                    <option value="high">Maior preço</option>
+                    <option value="name">Nome A–Z</option>
+                  </select>
+                </label>
+              </div>
+              <fieldset>
+                <legend>Ocultar itens com estas marcações</legend>
+                <div className="allergen-checks">
+                  {allergenNames.map((a) => (
+                    <label key={a}>
+                      <input
+                        type="checkbox"
+                        checked={excluded.includes(a)}
+                        onChange={() =>
+                          setExcluded((v) =>
+                            v.includes(a)
+                              ? v.filter((x) => x !== a)
+                              : [...v, a],
+                          )
+                        }
+                      />
+                      {a}
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+              <label className="check-line">
+                <input
+                  type="checkbox"
+                  checked={reviewedOnly}
+                  onChange={(e) => setReviewedOnly(e.target.checked)}
+                />{" "}
+                Mostrar apenas fichas conferidas pela cozinha
+              </label>
+              <p className="hint">
+                O filtro usa as marcações cadastradas, não garante ausência de
+                alergênicos. Confirme com a equipe antes de pedir.
+              </p>
+              <button className="secondary" onClick={clearFilters}>
+                Limpar filtros
+              </button>
+            </section>
+          )}
+          <label className="mobile-category field">
+            Ir para uma categoria
+            <select
+              value={category}
+              onChange={(e) => setCategory(e.target.value)}
+            >
+              <option>Todos</option>
+              {categories.map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          </label>
           <div className="menu-layout">
             <aside className="categories">
               <div className="category-heading">
@@ -301,20 +488,15 @@ export function Storefront({
                 </button>
               ))}
             </aside>
-            <div className="catalog-content">
+            <div
+              className={`catalog-content ${compact ? "compact-catalog" : ""}`}
+            >
               {visible.length === 0 ? (
                 <div className="empty">
                   <Search />
                   <h2>Nenhum produto encontrado</h2>
                   <p>Tente outro nome ou código.</p>
-                  <button
-                    onClick={() => {
-                      setCategory("Todos");
-                      setQuery("");
-                    }}
-                  >
-                    Limpar filtros
-                  </button>
+                  <button onClick={clearFilters}>Limpar filtros</button>
                 </div>
               ) : (
                 categories.map((c) => {
@@ -393,7 +575,9 @@ export function Storefront({
       )}
       {detail && (
         <ProductDetail
-          product={detail.product}
+          product={
+            products.find((p) => p.id === detail.product.id) || detail.product
+          }
           item={detail.item}
           onClose={() => setDetail(null)}
           onSave={(item) => {
@@ -490,10 +674,17 @@ export function Storefront({
                   onChange={(e) => setComandaTable(e.target.value)}
                 >
                   <option value="">Prefiro não informar</option>
-                  {tables.map((t) => <option key={t} value={t}>Mesa {t}</option>)}
+                  {tables.map((t) => (
+                    <option key={t} value={t}>
+                      Mesa {t}
+                    </option>
+                  ))}
                 </select>
               </label>
-              <p className="hint">Você pode continuar sem preencher. O nome vale somente para esta seleção.</p>
+              <p className="hint">
+                Você pode continuar sem preencher. O nome vale somente para esta
+                seleção.
+              </p>
             </fieldset>
             {items.length === 0 ? (
               <p>Seu pedido ainda está vazio.</p>
@@ -599,9 +790,15 @@ export function Storefront({
             <p className="hint">
               Mostre sua comanda ao garçom para conferir e registrar o pedido.
             </p>
+            {invalidItems && (
+              <p role="alert" className="error">
+                Um item ficou indisponível ou suas opções mudaram. Edite ou
+                remova esse item antes de apresentar a comanda.
+              </p>
+            )}
             <button
               className="primary full"
-              disabled={!items.length}
+              disabled={!items.length || invalidItems}
               onClick={() => setShowComanda(true)}
             >
               Mostrar ao garçom
@@ -611,19 +808,34 @@ export function Storefront({
         </Modal>
       )}
       {showComanda && (
-        <Modal title="Comanda para o garçom" onClose={() => setShowComanda(false)}>
+        <Modal
+          title="Comanda para o garçom"
+          onClose={() => setShowComanda(false)}
+        >
           <div className="dialog-content comanda">
             <span className="eyebrow">RESTAURANTE CACIQUE</span>
             <h2>Sua comanda</h2>
+            <span className="comanda-status">
+              PARA CONFERÊNCIA · NÃO ENVIADA
+            </span>
             <p className="muted">
-              Confira com o garçom. Ele registra o pedido no sistema do restaurante.
+              Confira com o garçom. Ele registra o pedido no sistema do
+              restaurante.
             </p>
             <div className="comanda-meta">
-              <strong>{selectedComandaTable ? `Mesa ${selectedComandaTable}` : "Mesa não informada"}</strong>
-              <span>{count} {count === 1 ? "item" : "itens"}</span>
+              <strong>
+                {selectedComandaTable
+                  ? `Mesa ${selectedComandaTable}`
+                  : "Mesa não informada"}
+              </strong>
+              <span>
+                {count} {count === 1 ? "item" : "itens"}
+              </span>
             </div>
             {customerName.trim() && (
-              <p className="comanda-customer"><b>Cliente:</b> {customerName.trim()}</p>
+              <p className="comanda-customer">
+                <b>Cliente:</b> {customerName.trim()}
+              </p>
             )}
             <ol className="comanda-items">
               {items.map((item) => {
@@ -631,24 +843,56 @@ export function Storefront({
                 return (
                   <li key={item.key}>
                     <div className="comanda-item-heading">
-                      <strong className="comanda-quantity">{item.quantity}×</strong>
+                      <strong className="comanda-quantity">
+                        {item.quantity}×
+                      </strong>
                       <h3>{p?.name || "Produto indisponível"}</h3>
                     </div>
                     <p className="comanda-product-meta">
-                      {[p?.code ? `Cód. ${p.code}` : null, p && menuName(p.menu), p?.unit].filter(Boolean).join(" · ")}
+                      {[
+                        p?.code ? `Cód. ${p.code}` : null,
+                        p && menuName(p.menu),
+                        p?.unit,
+                      ]
+                        .filter(Boolean)
+                        .join(" · ")}
                     </p>
                     {p?.options.map((group) => {
-                      const selected = group.values.filter((v) => item.options.includes(v.id));
+                      const selected = group.values.filter((v) =>
+                        item.options.includes(v.id),
+                      );
                       return selected.length ? (
                         <p className="comanda-options" key={group.id}>
                           <b>{group.name}:</b>{" "}
-                          {selected.map((v) => v.name + (v.price ? ` (+${money(v.price)})` : "")).join(", ")}
+                          {selected
+                            .map(
+                              (v) =>
+                                v.name +
+                                (v.price ? ` (+${money(v.price)})` : ""),
+                            )
+                            .join(", ")}
                         </p>
                       ) : null;
                     })}
-                    {item.note && <p className="item-note">Obs.: {item.note}</p>}
+                    {item.note && (
+                      <p className="item-note">Obs.: {item.note}</p>
+                    )}
                     <div className="comanda-price">
-                      <span>{money(getPrice(item) / item.quantity)} por unidade</span>
+                      <span>
+                        Prato: {money(p?.price || 0)}
+                        {getPrice(item) / item.quantity !== p?.price && (
+                          <>
+                            {" "}
+                            + adicionais:{" "}
+                            {money(
+                              getPrice(item) / item.quantity - (p?.price || 0),
+                            )}
+                          </>
+                        )}
+                        <br />
+                        {money(getPrice(item) / item.quantity)} ×{" "}
+                        {item.quantity}
+                      </span>
                       <strong>{money(getPrice(item))}</strong>
                     </div>
                   </li>
@@ -656,7 +900,10 @@ export function Storefront({
               })}
             </ol>
             {note && (
-              <section className="comanda-note" aria-label="Observação da comanda">
+              <section
+                className="comanda-note"
+                aria-label="Observação da comanda"
+              >
                 <h3>Observação da comanda</h3>
                 <p>{note}</p>
               </section>

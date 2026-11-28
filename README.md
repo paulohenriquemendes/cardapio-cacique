@@ -6,7 +6,17 @@ No carrinho, **Mostrar ao garçom** abre a comanda para conferência: mesa selec
 
 O cliente pode informar nome e mesa da comanda na revisão, ambos opcionais. A mesa pode ser omitida mesmo quando a página tem uma mesa selecionada. Esses campos servem à conferência presencial; não criam cadastro nem são enviados a um servidor. O nome fica apenas na memória da página, sem armazenamento no navegador ou recuperação de visitas anteriores, e é limpo ao esvaziar a seleção.
 
-O site é exportado como HTML/CSS/JavaScript estático e continua na Cloudflare Pages. O acesso `/admin/` usa Supabase Auth para gerenciar fotografias no Supabase Storage. Não há servidor Next.js, criação de pedidos nem segredos no site. O catálogo vem de `database/catalog.json`, preservando o conteúdo dos PDFs; as fotografias enviadas no painel substituem as ilustrações sem republicar o site. O sistema completo permanece no repositório `cacique-novos-cardapios`.
+O site é exportado como HTML/CSS/JavaScript estático e continua na Cloudflare Pages. O acesso `/admin/` usa Supabase Auth para gerenciar preços, alergênicos, sugestões da casa e fotografias. Não há servidor Next.js, criação de pedidos nem segredos no site. O catálogo inicial vem de `database/catalog.json`; as publicações do painel são carregadas do Supabase sem republicar o site. O sistema completo permanece no repositório `cacique-novos-cardapios`.
+
+## Painel e revisão da cozinha
+
+Em `/admin/`, a aba **Cardápio e cozinha** permite buscar os 429 produtos dos dois cardápios, editar preços (incluindo opções e adicionais), disponibilidade, sugestões da casa e alergênicos. Os destaques são sugestões editoriais; não representam um ranking de vendas.
+
+Use **Salvar rascunho** para preparar mudanças sem alterar o site. **Revisar e publicar** mostra as diferenças e exige confirmação antes de publicar. Cada alergênico pode estar identificado, a confirmar ou sem marcação. A remoção exige uma justificativa. A revisão completa só pode ser concluída quando não houver marcações a confirmar; as revisões parciais anteriores não foram tratadas como validação de toda a ficha. O histórico registra responsável, data, alterações e observação. Alterações simultâneas são detectadas: atualize e reabra a ficha antes de tentar novamente.
+
+As tabelas `menu_public`, `menu_management` e `menu_history` separam dados publicados, rascunhos e histórico. Visitantes só podem ler os dados publicados. Os papéis autenticados `admin` e `photo_editor` gerenciam o painel; a função `save_menu_item` valida os valores e grava publicação e histórico na mesma transação. Não há sincronização automática com Google Docs, Planilhas ou o sistema completo.
+
+O cardápio público inclui filtros por preço máximo, ordenação, ficha conferida e exclusão de marcações de alergênicos (identificadas ou a confirmar). Esses filtros não certificam ausência de ingredientes ou contato cruzado. No celular, há seletor de categorias e uma lista compacta opcional.
 
 ## Alergênicos
 
@@ -18,7 +28,7 @@ Acesse `https://cardapio-cacique.pages.dev/admin/` com a credencial fornecida se
 
 O cliente carrega as fotos ao abrir o cardápio, ao voltar à janela e a cada 60 segundos enquanto a página estiver visível. Para conferir imediatamente uma troca, atualize o cardápio. **Voltar à imagem ilustrativa** desfaz a associação; o arquivo anterior permanece guardado. Arquivos antigos não são apagados automaticamente, permitindo recuperação e evitando remoção acidental. No futuro pode-se limpar arquivos sem associação para economizar armazenamento.
 
-Os usuários com `app_metadata.role = photo_editor` só gerenciam fotografias, sem alterar produtos, preços ou pedidos. As regras RLS protegem `product_photos`; o bucket `menu-photos` permite leitura pública e inserção autenticada para editores. Objetos existentes não podem ser sobrescritos por esse acesso. Cada troca cria uma URL nova, evitando cache de imagens antigas. O papel `admin` existente também pode gerenciar as fotos.
+Os usuários com `app_metadata.role = photo_editor` ou `admin` gerenciam fotografias e as fichas deste cardápio. Esse acesso não altera produtos ou pedidos do sistema completo. As regras RLS protegem `product_photos`; o bucket `menu-photos` permite leitura pública e inserção autenticada para editores. Objetos existentes não podem ser sobrescritos por esse acesso. Cada troca cria uma URL nova, evitando cache de imagens antigas.
 
 ## Desenvolvimento
 
@@ -46,13 +56,17 @@ Fotos enviadas pelo administrador ficam no Supabase e aparecem nos dois sites. A
 
 ## Atualizações
 
-Para fotografias, use `/admin/` na Cloudflare ou `/cardapio-cacique/admin/` no GitHub Pages: nenhuma alteração de código, commit ou deploy é necessária. Para dados e preços (em centavos), edite `database/catalog.json`, mantendo os IDs, menus e categorias corretos. Faça commit e push na `main`; o GitHub Actions compila e publica a atualização automaticamente nos dois destinos, em workflows independentes. Alterações no painel do sistema completo não sincronizam automaticamente com este catálogo independente.
+Para fotografias, preços, alergênicos, disponibilidade e sugestões, use `/admin/` na Cloudflare ou `/cardapio-cacique/admin/` no GitHub Pages: nenhum commit ou deploy é necessário. Os clientes atualizam ao abrir, retornar à janela e a cada 60 segundos enquanto a página estiver visível. Para nomes, descrições, categorias ou estrutura de opções, atualize o catálogo e mantenha a base de gestão compatível; os preços publicados no banco têm prioridade sobre o JSON. Alterações de código são publicadas por push na `main`, nos dois destinos, em workflows independentes.
 
-As fotografias dependem da disponibilidade e dos limites do Supabase. Se o serviço estiver indisponível, a consulta continua com o catálogo e ilustrações locais. Projetos gratuitos podem ser pausados por inatividade; a reativação é feita pelo dashboard Supabase.
+As fotografias e atualizações do painel dependem da disponibilidade e dos limites do Supabase. Se o serviço estiver indisponível na abertura, a consulta usa o catálogo e ilustrações locais; os valores mais recentes do painel podem não estar disponíveis. Projetos gratuitos podem ser pausados por inatividade; a reativação é feita pelo dashboard Supabase.
+
+As migrações `20261128064449_menu_editor_review.sql` e `20261128105931_menu_editor_argument_validation.sql` criam o fluxo de gestão e validação. A base existente foi inicializada com os 429 produtos e marcações atuais. Em um novo ambiente, inicialize `menu_public` com os UUIDs e o resultado de `initialPayload` para cada produto e `menu_management` com uma cópia desses payloads, usando acesso de servidor. Não sobreponha publicações existentes ao inicializar.
 
 ## Verificação
 
 `npm run build` verifica TypeScript e a exportação estática. `node scripts/check-photos.mjs` verifica Auth, upload, leitura pública, RLS, MIME, proteção de preços e restrição de garçom. Esse teste exige credenciais em `.local/photo-admin.json`, as credenciais de teste da equipe do sistema completo e a associação temporária do café 903 feita pelo painel. Após testar, restaure a ilustração pelo próprio painel. `.local/` e `.env.local` são ignorados pelo Git.
+
+`node scripts/check-menu-manager.mjs` verifica leitura pública, bloqueio de edição anônima, validação de valores, rascunho isolado, concorrência, publicação e histórico. Requer `.env.local` e `.local/photo-admin.json`. Salva um rascunho técnico e publica os valores originais, preservando os valores públicos; esses testes ficam identificados no histórico.
 
 ## Rotas
 

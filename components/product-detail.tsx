@@ -20,10 +20,12 @@ export function ProductDetail({
   const [quantity, setQuantity] = useState(item?.quantity || 1),
     [options, setOptions] = useState<string[]>(item?.options || []),
     [note, setNote] = useState(item?.note || "");
-  const valid = p.options.every((g) => {
-    const n = g.values.filter((v) => options.includes(v.id)).length;
-    return n >= g.min && n <= g.max;
-  });
+  const valid =
+    p.active &&
+    p.options.every((g) => {
+      const n = g.values.filter((v) => options.includes(v.id)).length;
+      return n >= g.min && n <= g.max;
+    });
   const total =
     (p.price +
       p.options
@@ -135,7 +137,11 @@ export function ProductDetail({
           </button>
         </div>
         {!valid && (
-          <p className="hint">Escolha as opções obrigatórias para continuar.</p>
+          <p className="hint">
+            {p.active
+              ? "Escolha as opções obrigatórias para continuar."
+              : "Este produto está indisponível no momento."}
+          </p>
         )}
       </div>
     </Modal>

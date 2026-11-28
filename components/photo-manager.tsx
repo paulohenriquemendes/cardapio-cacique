@@ -15,8 +15,10 @@ import {
 import { Brand } from "./brand";
 import { Modal } from "./modal";
 import { ProductVisual } from "./product-visual";
+import { MenuManager } from "./menu-manager";
 
 export function PhotoManager() {
+  const [section, setSection] = useState("menu");
   const [ready, setReady] = useState(false),
     [authorized, setAuthorized] = useState(false);
   const [photos, setPhotos] = useState<PhotoRecord[]>([]),
@@ -57,7 +59,9 @@ export function PhotoManager() {
     }
     void verify();
     const { data: listener } = client.auth.onAuthStateChange(() => {
-      void verify();
+      setTimeout(() => {
+        if (active) void verify();
+      }, 0);
     });
     return () => {
       active = false;
@@ -207,8 +211,8 @@ export function PhotoManager() {
           }}
         >
           <span className="eyebrow">ADMINISTRAÇÃO DO CARDÁPIO</span>
-          <h1>Fotos dos produtos</h1>
-          <p>Entre para enviar as fotografias do restaurante.</p>
+          <h1>Painel do Cacique</h1>
+          <p>Preços, alergênicos, revisão da cozinha e fotografias.</p>
           <label className="field">
             Usuário ou e-mail
             <input
@@ -258,114 +262,135 @@ export function PhotoManager() {
           Sair
         </button>
       </header>
-      <main className="photo-admin">
-        <span className="eyebrow">ADMINISTRAÇÃO DO CARDÁPIO</span>
-        <h1>Fotografias do Cacique</h1>
-        <p>
-          Localize o produto, escolha a foto e salve. A imagem será atualizada
-          no cardápio do cliente.
-        </p>
-        <div className="photo-menu-tabs">
-          {(["REFEICOES", "CAFE_DA_MANHA"] as Menu[]).map((m) => (
-            <button
-              key={m}
-              className={menu === m ? "primary" : "secondary"}
-              aria-pressed={menu === m}
-              onClick={() => {
-                setMenu(m);
-                setCategory("");
-              }}
-            >
-              {m === "REFEICOES" ? "Refeições" : "Café da manhã"}
-            </button>
-          ))}
-        </div>
-        <div className="photo-filters">
-          <label className="field">
-            Buscar produto
-            <input
-              placeholder="Nome, código ou categoria"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-            />
-          </label>
-          <label className="field">
-            Categoria
-            <select
-              value={category}
-              onChange={(e) => setCategory(e.target.value)}
-            >
-              <option value="">Todas as categorias</option>
-              {categories.map((c) => (
-                <option key={c}>{c}</option>
-              ))}
-            </select>
-          </label>
-          <label className="field">
-            Fotografia
-            <select value={filter} onChange={(e) => setFilter(e.target.value)}>
-              <option value="all">Todas</option>
-              <option value="missing">Sem foto enviada</option>
-              <option value="real">Com foto enviada</option>
-            </select>
-          </label>
-        </div>
-        <p>
-          {visible.length} produtos ·{" "}
-          {products.filter((p) => photoMap.has(p.id)).length} com foto enviada
-        </p>
-        {notice && (
-          <p className="photo-notice" role="status">
-            {notice}
+      <nav className="admin-tabs" aria-label="Áreas do painel">
+        <button
+          className={section === "menu" ? "primary" : "secondary"}
+          onClick={() => setSection("menu")}
+        >
+          Cardápio e cozinha
+        </button>
+        <button
+          className={section === "photos" ? "primary" : "secondary"}
+          onClick={() => setSection("photos")}
+        >
+          Fotografias
+        </button>
+      </nav>
+      {section === "menu" ? (
+        <MenuManager />
+      ) : (
+        <main className="photo-admin">
+          <span className="eyebrow">ADMINISTRAÇÃO DO CARDÁPIO</span>
+          <h1>Fotografias do Cacique</h1>
+          <p>
+            Localize o produto, escolha a foto e salve. A imagem será atualizada
+            no cardápio do cliente.
           </p>
-        )}
-        {error && !selected && (
-          <p className="error" role="alert">
-            {error}
-          </p>
-        )}
-        <div className="photo-grid">
-          {visible.map((p) => (
-            <article className="photo-card" key={p.id}>
-              <ProductVisual
-                product={
-                  photoMap.has(p.id)
-                    ? {
-                        ...p,
-                        image: photoUrl(photoMap.get(p.id)!.storage_path),
-                      }
-                    : p
-                }
+          <div className="photo-menu-tabs">
+            {(["REFEICOES", "CAFE_DA_MANHA"] as Menu[]).map((m) => (
+              <button
+                key={m}
+                className={menu === m ? "primary" : "secondary"}
+                aria-pressed={menu === m}
+                onClick={() => {
+                  setMenu(m);
+                  setCategory("");
+                }}
+              >
+                {m === "REFEICOES" ? "Refeições" : "Café da manhã"}
+              </button>
+            ))}
+          </div>
+          <div className="photo-filters">
+            <label className="field">
+              Buscar produto
+              <input
+                placeholder="Nome, código ou categoria"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
               />
-              <div>
-                <small>
-                  {p.category} · {p.code || "Sem código"}
-                </small>
-                <h2>{p.name}</h2>
-                <p>
-                  {p.unit} ·{" "}
-                  {photoMap.has(p.id) ? "Foto enviada" : "Imagem ilustrativa"}
-                </p>
-                <button
-                  className="primary full"
-                  onClick={() => {
-                    setSelected(p);
-                    setDraft(null);
-                    setError("");
-                    setNotice("");
-                  }}
-                >
-                  {photoMap.has(p.id) ? "Trocar foto" : "Enviar foto"}
-                  <span className="sr-only"> de {p.name}</span>
-                </button>
-              </div>
-            </article>
-          ))}
-        </div>
-        {!visible.length && (
-          <p>Nenhum produto encontrado. Experimente outro nome ou código.</p>
-        )}
-      </main>
+            </label>
+            <label className="field">
+              Categoria
+              <select
+                value={category}
+                onChange={(e) => setCategory(e.target.value)}
+              >
+                <option value="">Todas as categorias</option>
+                {categories.map((c) => (
+                  <option key={c}>{c}</option>
+                ))}
+              </select>
+            </label>
+            <label className="field">
+              Fotografia
+              <select
+                value={filter}
+                onChange={(e) => setFilter(e.target.value)}
+              >
+                <option value="all">Todas</option>
+                <option value="missing">Sem foto enviada</option>
+                <option value="real">Com foto enviada</option>
+              </select>
+            </label>
+          </div>
+          <p>
+            {visible.length} produtos ·{" "}
+            {products.filter((p) => photoMap.has(p.id)).length} com foto enviada
+          </p>
+          {notice && (
+            <p className="photo-notice" role="status">
+              {notice}
+            </p>
+          )}
+          {error && !selected && (
+            <p className="error" role="alert">
+              {error}
+            </p>
+          )}
+          <div className="photo-grid">
+            {visible.map((p) => (
+              <article className="photo-card" key={p.id}>
+                <ProductVisual
+                  product={
+                    photoMap.has(p.id)
+                      ? {
+                          ...p,
+                          image: photoUrl(photoMap.get(p.id)!.storage_path),
+                        }
+                      : p
+                  }
+                />
+                <div>
+                  <small>
+                    {p.category} · {p.code || "Sem código"}
+                  </small>
+                  <h2>{p.name}</h2>
+                  <p>
+                    {p.unit} ·{" "}
+                    {photoMap.has(p.id) ? "Foto enviada" : "Imagem ilustrativa"}
+                  </p>
+                  <button
+                    className="primary full"
+                    onClick={() => {
+                      setSelected(p);
+                      setDraft(null);
+                      setError("");
+                      setNotice("");
+                    }}
+                  >
+                    {photoMap.has(p.id) ? "Trocar foto" : "Enviar foto"}
+                    <span className="sr-only"> de {p.name}</span>
+                  </button>
+                </div>
+              </article>
+            ))}
+          </div>
+          {!visible.length && (
+            <p>Nenhum produto encontrado. Experimente outro nome ou código.</p>
+          )}
+        </main>
+      )}
       {selected && (
         <Modal title={`Foto de ${selected.name}`} onClose={close}>
           <div className="dialog-content">
