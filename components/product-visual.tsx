@@ -32,7 +32,7 @@ export function ProductVisual({
       {image ? (
         <>
           <img
-            src={assetPath(image)}
+            src={assetPath(generated ? `${image}?v=mesa-20261202` : image)}
             alt={
               p.image
                 ? p.name
@@ -44,11 +44,6 @@ export function ProductVisual({
             }
             loading="lazy"
           />
-          {!p.image && (
-            <small className="temporary-photo">
-              {generated ? "Ilustração por IA" : "Imagem ilustrativa"}
-            </small>
-          )}
         </>
       ) : (
         <>

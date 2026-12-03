@@ -550,7 +550,10 @@ export function Storefront({
       )}
       <footer className="site-footer">
         <Brand href={base || "/"} />
-        <p>Desde 1965, acolhendo você à nossa mesa.</p>
+        <div className="footer-notes">
+          <p>Desde 1965, acolhendo você à nossa mesa.</p>
+          <p>O cardápio inclui imagens ilustrativas geradas por IA. A apresentação dos produtos pode variar.</p>
+        </div>
       </footer>
       {count > 0 && (
         <div className="cart-bar">
